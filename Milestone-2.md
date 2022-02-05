@@ -1,9 +1,14 @@
 # Introduction
+(describe the chosen project, what does the system do, where did you find it, why did you select it)
 
 # Migration to CI
+(describe which changes you had to make to move it to GitHub CI, which challenges did you encounter and how did you save these challenges.)
 
-# CI workflows
+# CI Workflows
+(explain the workflows setup)
 
 # CI Change Scenario
+(describe a sample scenario with screen shots that shows the CI workflows at work)
 
 ## Team Work Log
+(describe a log book of all work that team members performed on this project, including times and tasks performed.)
