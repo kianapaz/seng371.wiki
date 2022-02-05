@@ -10,5 +10,5 @@
 ## CI Change Scenario
 (describe a sample scenario with screen shots that shows the CI workflows at work)
 
-### Team Work Log
+## Team Work Log
 (describe a log book of all work that team members performed on this project, including times and tasks performed.)
