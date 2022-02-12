@@ -14,7 +14,7 @@ We discovered Freeplane on the SourceForge website and the main factor in our de
 **(describe a sample scenario with screen shots that shows the CI workflows at work)**
 
 ## Team Work Log
-**(describe a log book of all work that team members performed on this project, including times and tasks performed.)**
+** A log book that tracks our work times and tasks performed of all work that team members. **
 ### Austin
 - 1 Hour: Searching SourceForge
 - 2 Hours: Searching GitHub Topics
