@@ -21,6 +21,7 @@ We discovered Freeplane on the SourceForge website and the main factor in our de
 - 1 Hour: Add information to ReadMe and Introduction on Wiki page
 ### Kiana
 - 1 Hour: Setup GitHub repo and initial Wiki page, Added Austin, Ama, TA's, and Jens to repo, Pushed the cloned open source project to the repo
+- 1 Hour: Looking into integrating CI. 
 - 1 Hour: Searching GitHub Topics
 ### Ama
 - 1 Hour: Searching GitHub Topics
