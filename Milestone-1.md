@@ -20,7 +20,7 @@ We discovered Freeplane on the SourceForge website and the main factor in our de
 - 2 Hours: Searching GitHub Topics
 - 1 Hour: Add information to ReadMe and Introduction on Wiki page
 - 1 Hour: Researching which workflow template would work best and build instructions for open source project.
-- 1 Hour: Setup Kanban board and created the initial X issues.
+- 1 Hour: Setup Kanban board and created the initial 5 issues.
 ### Kiana
 - 1 Hour: Setup GitHub repo and initial Wiki page, Added Austin, Ama, TA's, and Jens to repo, Pushed the cloned open source project to the repo
 - 1 Hour: Looking into integrating CI. 
