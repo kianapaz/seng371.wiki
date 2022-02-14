@@ -21,7 +21,7 @@ Saves:
 - The comparison showed that our seng371 repo was missing a lib folder, .gitattributes, and a .travis.yml file which were all present in the forked repo.
 - Austin verified in his own private copy of our seng371 repo that the addition of these files indeed cause the gradle.yml file to execute properly and passed all tests.
 
-**Initial Rough Draft (I added a rough draft doc within our Google Doc)***
+**Initial Rough Draft (I added a rough draft doc within our Google Doc)**<br/>
 Migrating Freeplane to continuous integration (CI) was not as smooth as we would have liked. We thought the only change required was the addition of a GitHub workflow to the repo, but we were wrong. After the addition of the Gradle with Java workflow in the .github/workflows directory we also needed to add all the gradle wrappers for gradle build to execute. This is when our problems started to occur.
 
 The first problem we encountered was specifying the correct JDK and gradle version within the gradle.yml file. This required executing the gradle.yml file numerous times because the build failures did not provide descriptive feedback on why they failed. The solution was using JDK version 11 with the following line, “gradle/gradle-build-action@v2” in the gradle setup, and then everything was built successfully. However, once the builds were successful the executions were failing now.
