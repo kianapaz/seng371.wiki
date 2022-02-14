@@ -21,6 +21,16 @@ Saves:
 - The comparison showed that our seng371 repo was missing a lib folder, .gitattributes, and a .travis.yml file which were all present in the forked repo.
 - Austin verified in his own private copy of our seng371 repo that the addition of these files indeed cause the gradle.yml file to execute properly and passed all tests.
 
+**Initial Rough Draft (I added a rough draft doc within our Google Doc)***
+Migrating Freeplane to continuous integration (CI) was not as smooth as we would have liked. We thought the only change required was the addition of a GitHub workflow to the repo, but we were wrong. After the addition of the Gradle with Java workflow in the .github/workflows directory we also needed to add all the gradle wrappers for gradle build to execute. This is when our problems started to occur.
+
+The first problem we encountered was specifying the correct JDK and gradle version within the gradle.yml file. This required executing the gradle.yml file numerous times because the build failures did not provide descriptive feedback on why they failed. The solution was using JDK version 11 with the following line, “gradle/gradle-build-action@v2” in the gradle setup, and then everything was built successfully. However, once the builds were successful the executions were failing now.
+
+The next problem we encountered was executing the build.gradle file. Upon the executions failing we received the error that the following file was missing, “:kitfox-svg-salamander-1.1.1-p1:” and we were thoroughly confused as to why it was missing a file. Because we had cloned this repository from the original repository. Kiana decided to fork the original repository and run our gradle.yml and to her surprise the gradle.yml executed perfectly with no failures. With this knowledge in hand, Austin and Kiana started doing a comparison of the forked repository and this cloned repository. This comparison proved to be quite beneficial because we discovered our cloned repository was missing a .gitattributes file, .travis.yml file, and a lib folder. To verify that missing items were indeed the issue a copy of our cloned repository was run with the missing items, and the gradle.yml built and executed successfully. When we pushed the three missing items to the cloned repository we discovered our last problem.
+
+The last problem we encountered was during the pushing of the missing items the lib folder was not being pushed. We looked all over the repository to figure out why, as the lib folder was located in a subdirectory. Within the subdirectory a .gitignore file was present but did not include a line indicating that the lib folder should be ignored. After some more searching and testing it was discovered that the .gitignore file located in the root of the repository was the culprit. Within the root .gitignore file was a line containing lib. Once this line was commented out we were able to successfully upload the final missing item to our cloned repository and successfully run our gradle.yml file.
+
+
 ## CI Workflows
 **(explain the workflows setup)**
 
