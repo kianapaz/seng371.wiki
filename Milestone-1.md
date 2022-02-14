@@ -7,13 +7,13 @@ We discovered Freeplane on the SourceForge website and the main factor in our de
 ## Migration to CI
 **(describe which changes you had to make to move it to GitHub CI, which challenges did you encounter and how did you save these challenges.)**
 
-(Key points of what was needed, convert to an actual paragraph near the end)
+(Key points of what was needed, convert to an actual paragraph near the end)<br/>
 Changes:
 - Added the .github/workflows directory. Within this directory added the Gradle.yml and the <ToBeAdded>.yml workflows.
 
 Challenges:
 - The gradle.yml was failing the gradle execution process due to the missing ":kitfox-svg-salamander-1.1.1-p1:" file
-- (Kiana, did you have any other issues?)
+- **(Kiana, did you have any other issues?)**
 
 Saves:
 - We discovered our gradle.yml worked fine on a forked version of the open source project. Thus, Austin compared our seng371 repo with the forked repo.
