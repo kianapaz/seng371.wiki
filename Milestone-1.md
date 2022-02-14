@@ -46,6 +46,7 @@ The last problem we encountered was during the pushing of the missing items the 
 - 1 Hour: Researching which workflow template would work best and build instructions for open source project.
 - 1 Hour: Setup Kanban board and created the initial 5 issues.
 - 1.5 Hours: Researching the gradle.yml errors, comparing the seng371 repo with the forked repo for differences, Verifying that the missing files were the problem, pushing the verified missing files to the NeededFiles branch on the seng371 repo, creating the pull request to merge the NeededFiles branch with the main branch.
+- 30mins: Wrote the initial rough draft of the Migration to CI section.
 ### Kiana
 - 1 Hour: Setup GitHub repo and initial Wiki page, Added Austin, Ama, TA's, and Jens to repo, Pushed the cloned open source project to the repo
 - 1 Hour: Looking into integrating CI. 
