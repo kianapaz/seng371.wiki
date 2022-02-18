@@ -20,13 +20,12 @@ Challenges:
 - After adding a Matrix Build Strategy to workflow 2, one of the builds failed all versions of OS and JDK versions specified. 
 
 Saves:
-- We discovered our gradle.yml worked fine on a forked version of the open source project. Thus, Austin compared our seng371 repo with the forked repo.
+- We discovered our `gradle.yml` worked fine on a forked version of the open source project. Thus, Austin compared our seng371 repo with the forked repo.
 - The comparison showed that our seng371 repo was missing a `lib` folder, `.gitattributes`, and a `.travis.yml` file which were all present in the forked repo.
 - Austin verified in his own private copy of our seng371 repo that the addition of these files indeed cause the gradle.yml file to execute properly and passed all tests.
 - Kiana abandoned the Java CI with ANT after realizing that it would be too much work to add a new `build.xml` file. 
  
 
-**Initial Rough Draft (I added a rough draft doc within our Google Doc)**<br/>
 Migrating Freeplane to continuous integration (CI) was not as smooth as initially presumed. We thought the only change required was the addition of a GitHub workflow to the repo, but we were wrong. After the addition of the Gradle with Java workflow in the `.github/workflows` directory, we also needed to add all the Gradle wrappers for the Gradle build to execute. This is when our problems started to occur.
 
 The first problem we encountered was specifying the correct JDK and Gradle version within the gradle.yml file. This required executing the gradle.yml file numerous times because the build failures did not provide descriptive feedback on why they failed. The solution was using JDK version 11 with the following line, “`gradle/gradle-build-action@v2`” in the Gradle setup, and then everything was built successfully. However, once the builds were successful the executions were failing now.
@@ -39,10 +38,10 @@ The last problem we encountered was during the pushing of the missing items the 
 
 
 ## CI Workflows
-**(explain the workflows setup)**
-Workflow 1: The first CI Workflow was set up with the Github built-in Configure Java with Gradle. The initial setup required troubleshooting in order to have a successful build. In doing so, the `gradle.yml` file was edited to specify the JDK version as well as run on OS: Mac, Ubuntu, and Windows. This workflow is triggered whenever there is a change to the code in the repository. If a Pull Request is created, the CI is triggered and the `gradle.yml` file will build with the changes. Alerting if it is successful or not. 
+Workflow 1: The first CI Workflow was set up with the Github built-in Configure `Java with Gradle`. The initial setup required troubleshooting in order to have a successful build. In doing so, the `gradle.yml` file was edited to specify the JDK version as well as run on OS: Mac, Ubuntu, and Windows. This workflow is triggered whenever there is a change to the code in the repository. If a Pull Request is created, the CI is triggered and the `gradle.yml` file will build with the changes. Alerting if it is successful or not.   
+
 Workflow 2: 
-The second CI Workflow was also set up with the Github built-in Configure Java with Gradle.
+The second CI Workflow was also set up with the Github built-in Configure `Java with Gradle`. Once it was setup, the workflow 2 file was edited to use a Matrix Build that would run on the OS: Mac, Ubuntu and Windows. The Matrix Build also contains the Java JDK versions 11 and 17 to build and test the code of Freeplane. 
 
 ## CI Change Scenario
 **(describe a sample scenario with screen shots that shows the CI workflows at work)**
