@@ -23,6 +23,7 @@ Saves:
 - The comparison showed that our seng371 repo was missing a `lib` folder, `.gitattributes`, and a `.travis.yml` file which were all present in the forked repo.
 - Austin verified in his own private copy of our seng371 repo that the addition of these files indeed cause the gradle.yml file to execute properly and passed all tests.
 - Kiana abandoned the Java CI with ANT after realizing that it would be too much work to add a new `build.xml` file. 
+ 
 
 **Initial Rough Draft (I added a rough draft doc within our Google Doc)**<br/>
 Migrating Freeplane to continuous integration (CI) was not as smooth as initially presumed. We thought the only change required was the addition of a GitHub workflow to the repo, but we were wrong. After the addition of the Gradle with Java workflow in the `.github/workflows` directory, we also needed to add all the Gradle wrappers for the Gradle build to execute. This is when our problems started to occur.
@@ -39,6 +40,8 @@ The last problem we encountered was during the pushing of the missing items the 
 ## CI Workflows
 **(explain the workflows setup)**
 Workflow 1: The first CI Workflow was set up with the Github built-in Configure Java with Gradle. The initial setup required troubleshooting in order to have a successful build. In doing so, the `gradle.yml` file was edited to specify the JDK version as well as run on OS: Mac, Ubuntu, and Windows. This workflow is triggered whenever there is a change to the code in the repository. If a Pull Request is created, the CI is triggered and the `gradle.yml` file will build with the changes. Alerting if it is successful or not. 
+Workflow 2: 
+The second CI Workflow was also set up with the Github built-in Configure Java with Gradle.
 
 ## CI Change Scenario
 **(describe a sample scenario with screen shots that shows the CI workflows at work)**
