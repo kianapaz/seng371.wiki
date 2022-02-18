@@ -54,5 +54,7 @@ The last problem we encountered was during the pushing of the missing items the 
 - 1 Hour: Trying to fix failing build in GitHub Actions. 
 - 30 mins: Added branch protection.
 - 1.5 Hour: Running and editing grade build file to determine the reason for the build failures. Comparing to the parent repository of Freeplane. Troubleshooting with gradle. reviewing the fix made by Austin, merging pull requests, editing the branch protection rule. 
+- 1 Hour: Adding a second workflow, looking into how to make it more advanced. Made the mistake of trying to create an ANT workflow, but it did not have the build.xml file. 
 ### Ama
 - 1 Hour: Searching GitHub Topics
+- 1 Hour: Looking into different workflows and their pros and cons. 
