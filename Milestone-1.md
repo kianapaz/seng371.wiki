@@ -65,6 +65,8 @@ The second CI Workflow was also set up with the Github built-in Configure `Java 
 - 1.5 Hour: Running and editing grade build file to determine the reason for the build failures. Comparing to the parent repository of Freeplane. Troubleshooting with gradle. reviewing the fix made by Austin, merging pull requests, editing the branch protection rule. 
 - 1 Hour: Adding a second workflow, looking into how to make it more advanced. Made the mistake of trying to create an ANT workflow, but it did not have the build.xml file. 
 - 1 Hour: Looking into different additions that can be made to the build and test file for CI. Added advancements to the workflows, added a Matrix Build and Experimental build. Updating the Wiki as well. 
+- 30 min: Renaming files, and running build. 
 ### Ama
 - 1 Hour: Searching GitHub Topics
 - 1 Hour: Looking into different workflows and their pros and cons. 
+- 1 Hour: Created a second workflow with an experimental failure.
