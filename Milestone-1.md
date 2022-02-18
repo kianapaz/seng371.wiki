@@ -16,11 +16,13 @@ Challenges:
 - The `gradle.yml` was failing the gradle execution process due to the missing "`:kitfox-svg-salamander-1.1.1-p1:`" file. 
 - The gradle version and JDK version had to be specified in order to have a successful build. This was a difficult issue to fix because of the lack of description returned by the build failures. 
 - Attempted to add a new workflow using ANT. However, the repo was not setup to use a `build.xml` file.
+- After adding a Matrix Build Strategy to workflow 2, one of the builds failed all versions of OS and JDK versions specified. 
 
 Saves:
 - We discovered our gradle.yml worked fine on a forked version of the open source project. Thus, Austin compared our seng371 repo with the forked repo.
 - The comparison showed that our seng371 repo was missing a `lib` folder, `.gitattributes`, and a `.travis.yml` file which were all present in the forked repo.
 - Austin verified in his own private copy of our seng371 repo that the addition of these files indeed cause the gradle.yml file to execute properly and passed all tests.
+- 
 
 **Initial Rough Draft (I added a rough draft doc within our Google Doc)**<br/>
 Migrating Freeplane to continuous integration (CI) was not as smooth as initially presumed. We thought the only change required was the addition of a GitHub workflow to the repo, but we were wrong. After the addition of the Gradle with Java workflow in the `.github/workflows` directory, we also needed to add all the Gradle wrappers for the Gradle build to execute. This is when our problems started to occur.
