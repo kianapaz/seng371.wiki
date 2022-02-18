@@ -10,11 +10,12 @@ We discovered Freeplane on the SourceForge website and the main factor in our de
 Changes:
 - Setup the build process in GitHub Actions using **Gradle with Java**.
 - Created the gradle wrapper locally allowing for gradle build to be executed.
-- Added the `.github/workflows` directory. Within this directory added the `gradle.yml` and the <ToBeAdded>.yml workflows.
+- Added the `.github/workflows` directory. Within this directory added the `gradle.yml` and the `gradle-workflow2.yml` workflows.
 
 Challenges:
 - The `gradle.yml` was failing the gradle execution process due to the missing "`:kitfox-svg-salamander-1.1.1-p1:`" file. 
 - The gradle version and JDK version had to be specified in order to have a successful build. This was a difficult issue to fix because of the lack of description returned by the build failures. 
+- Attempted to add a new workflow using ANT. However, the repo was not setup to use a `build.xml` file.
 
 Saves:
 - We discovered our gradle.yml worked fine on a forked version of the open source project. Thus, Austin compared our seng371 repo with the forked repo.
