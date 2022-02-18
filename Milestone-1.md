@@ -22,7 +22,7 @@ Saves:
 - We discovered our gradle.yml worked fine on a forked version of the open source project. Thus, Austin compared our seng371 repo with the forked repo.
 - The comparison showed that our seng371 repo was missing a `lib` folder, `.gitattributes`, and a `.travis.yml` file which were all present in the forked repo.
 - Austin verified in his own private copy of our seng371 repo that the addition of these files indeed cause the gradle.yml file to execute properly and passed all tests.
-- 
+- Kiana abandoned the Java CI with ANT after realizing that it would be too much work to add a new `build.xml` file. 
 
 **Initial Rough Draft (I added a rough draft doc within our Google Doc)**<br/>
 Migrating Freeplane to continuous integration (CI) was not as smooth as initially presumed. We thought the only change required was the addition of a GitHub workflow to the repo, but we were wrong. After the addition of the Gradle with Java workflow in the `.github/workflows` directory, we also needed to add all the Gradle wrappers for the Gradle build to execute. This is when our problems started to occur.
