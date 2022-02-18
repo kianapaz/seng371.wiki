@@ -36,7 +36,7 @@ The last problem we encountered was during the pushing of the missing items the 
 ## CI Workflows
 **(explain the workflows setup)**
 Workflow 1: 
-This was initially setup with the Github built in `Build with Java`
+The first CI Workflow was setup with the Github built in `Configure Java with Gradle`. After initial troubleshooting to have a successful build, the build file was edited 
 
 ## CI Change Scenario
 **(describe a sample scenario with screen shots that shows the CI workflows at work)**
