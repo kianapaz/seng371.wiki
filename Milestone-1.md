@@ -38,10 +38,14 @@ The last problem we encountered was during the pushing of the missing items the 
 
 
 ## CI Workflows
-Workflow 1: The first CI Workflow was set up with the Github built-in Configure `Java with Gradle`. The initial setup required troubleshooting in order to have a successful build. In doing so, the `gradle.yml` file was edited to specify the JDK version as well as run on OS: Mac, Ubuntu, and Windows. This workflow is triggered whenever there is a change to the code in the repository. If a Pull Request is created, the CI is triggered and the `gradle.yml` file will build with the changes. Alerting if it is successful or not.   
+Workflow 1: 
+The first CI Workflow was set up with the Github built-in Configure `Java with Gradle`. The initial setup required troubleshooting in order to have a successful build. In doing so, the `gradle.yml` file was edited to specify the JDK version as well as run on OS: Mac, Ubuntu, and Windows. This Workflow is different from the other two because it is only triggered when there are changes, additions or deletions on a `Branch-Protection-Rule`. It will use a Matrix Build to build and test the Freeplane code using the most recent versions of Mac OS, Ubuntu OS and Windows OS, as well as the two newest versions of the JDK. 
 
 Workflow 2: 
-The second CI Workflow was also set up with the Github built-in Configure `Java with Gradle`. Once it was setup, the workflow 2 file was edited to use a Matrix Build that would run on the OS: Mac, Ubuntu and Windows. The Matrix Build also contains the Java JDK versions 11 and 17 to build and test the code of Freeplane. 
+The second CI Workflow was also set up with the Github built-in Configure `Java with Gradle`. Once it was setup, the workflow 2 file, `second_workflow.yml`, was edited to use a Matrix Build that would run on the OS: Mac, Ubuntu and Windows. The Matrix Build also contains the Java JDK versions 11 and 17 to build and test the code of Freeplane. This workflow is triggered whenever there is a change to the code in the repository. If a Pull Request is created, the CI is triggered and the `gradle.yml` file will build with the changes. Alerting if it is successful or not. This workflow also contains a `fail-fast` and `continue-on-error` which is used when the code is tested on an experimental build which may fail. In this case, the experimental build will fail because the JDK version 8 is not compatible with Freeplane. 
+
+Workflow 3: 
+The third CI Workflow was created originally as a second workflow, and kept for testing purposes. 
 
 ## CI Change Scenario
 **(describe a sample scenario with screen shots that shows the CI workflows at work)**
