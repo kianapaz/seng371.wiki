@@ -73,4 +73,4 @@ The third CI Workflow was created originally as a second workflow, and kept for 
 ### Ama
 - 1 Hour: Searching GitHub Topics
 - 1 Hour: Looking into different workflows and their pros and cons. 
-- 1 Hour: Created a second workflow with an experimental failure.
+- 2 Hour: Created a second workflow with an experimental failure.
