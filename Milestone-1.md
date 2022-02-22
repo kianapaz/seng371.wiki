@@ -75,4 +75,4 @@ The third CI Workflow was created originally as a second workflow, and kept for 
 - 1 Hour: Looking into different workflows and their pros and cons. 
 - 2 Hours: Created a second workflow with an experimental failure.
 - 1 Hour: Updating wiki documentation.
-- 1 Hour: Researching ways to improve on workflows.
+- 1 Hour: Researching advancements for the workflows other than the build matrix.
