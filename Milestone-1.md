@@ -1,8 +1,8 @@
 ## Introduction
 The Open-Source project we chose was Freeplane. 
-Freeplane is an open-source application developed with the goal of aiding in thinking, information sharing, and increasing productivity at work, home, and school. To achieve this Freeplane has integrated mind mapping and mapped information software into its core. Finally, Freeplane can be executed locally or portably on any operating system that has the latest version of Java installed. Freeplane was developed in Java using both OSGi and Java Swing.  
+Freeplane is an open-source application developed to aid in thinking, information sharing, and increasing productivity at work, home, and school. To achieve this Freeplane has integrated mind mapping and mapped information software into its core. Finally, Freeplane can be executed locally or portably on any operating system that has the latest version of Java installed. Freeplane was developed in Java using both OSGi and Java Swing.  
 
-We discovered Freeplane on the SourceForge website and the main factor in our decision was the lack of a continuous integration script. However, we did like what Freeplane was trying to achieve with their software. As students, we are always looking for tools to improve our productivity. Another deciding factor was that Freeplane had a build script already completed. Which helped immensely when adding continuous integration.
+We discovered Freeplane on the SourceForge website and the main factor in our decision was the lack of a continuous integration script. However, we did like what Freeplane was trying to achieve with their software. As students, we are always looking for tools to improve our productivity. Another deciding factor was that Freeplane had a build script already completed. Which helped immensely when adding continuous integration
 
 ## Migration to CI
 **(describe which changes you had to make to move it to GitHub CI, which challenges did you encounter and how did you save these challenges.)**
@@ -70,6 +70,7 @@ The third CI Workflow was created originally as a second workflow, and kept for 
 - 1 Hour: Adding a second workflow, looking into how to make it more advanced. Made the mistake of trying to create an ANT workflow, but it did not have the build.xml file. 
 - 1 Hour: Looking into different additions that can be made to the build and test file for CI. Added advancements to the workflows, added a Matrix Build and Experimental build. Updating the Wiki as well. 
 - 30 min: Renaming files, and running build. 
+- 1 Hour: Updating Wiki and Workflows. 
 ### Ama
 - 1 Hour: Searching GitHub Topics
 - 1 Hour: Looking into different workflows and their pros and cons. 
