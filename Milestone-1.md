@@ -36,9 +36,22 @@ The third CI Workflow was created originally as a second workflow and kept for t
 The third workflow then uses a Matrix Build to build and test the most recent OS, Windows, Ubuntu, and Mac, and uses the JDK version 11 and 17. The Gradle version is specified to 7.4 because the program uses deprecated Gradle features.    
 
 ## CI Change Scenario
-**(describe a sample scenario with screen shots that shows the CI workflows at work)**
 For Triggering Workflows 2 & 3:
+To begin, a branch is created locally. On this branch, file changes are made, including additions or deletions. 
+Once the changes are finalized the changes can be committed and pushed to the Main Branch. 
 ![](https://user-images.githubusercontent.com/49790257/155460414-655f1df1-1f9d-4d40-b6be-cb5d9c0f6597.png)
+In Github, a Pull Request is now made to merge the changes from the local branch onto Main. 
+The below image shows how the Workflow 2 & 3 are triggered to ensure the build and tests run successfully. 
+https://user-images.githubusercontent.com/49790257/155460448-4061a33d-2592-4621-a3f1-9148fcba9952.png
+Once successful, another team member will review and approve the changes made. Once approved and merged, the Pull Request will again do another build. The image below shows that Workflow 2 & 3 were again triggered by the merge. Ensuring the build and tests were successful with the new changes. 
+https://user-images.githubusercontent.com/49790257/155461012-dc74729a-97f8-435b-aa63-6879419ece33.png
+
+If there are any comments made to the PR, the user will then update their branch with those comments and re-push. This will again trigger a build for Workflow 2 & 3 until it is merged. 
+
+For Triggering Workflow 1:  
+To trigger Workflow 1, changes to a Branch Protection Rule will automatically trigger the Workflow 1 in Github Actions. 
+Workflow 1 is also setup as a cron job. It will build and test the Freeplane Repository every Monday at 8:30 am. This workflow is useful in a professional setting, since it allows for continuous integration and checks for any maintenance needed on the code. 
+
 
 ## Team Work Log
 **A log book that tracks our work times and tasks performed of all work that team members.**
