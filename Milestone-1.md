@@ -77,6 +77,7 @@ Below is an image that outlines the control flow for Workflow 1.
 - 1 Hour: Looking into different additions that can be made to the build and test file for CI. Added advancements to the workflows, added a Matrix Build and Experimental build. Updating the Wiki as well. 
 - 30 mins: Renaming files, and running build. 
 - 1 Hour: Updating Wiki and Workflows. 
+- 30 mins: Working on the CI walkthrough example.
 ### Ama
 - 1 Hour: Searching GitHub Topics
 - 1 Hour: Looking into different workflows and their pros and cons. 
