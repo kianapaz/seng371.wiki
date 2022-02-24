@@ -21,7 +21,7 @@ A third workflow was created as well. This workflow was mainly used for testing 
 
 All three workflow files contain a Build Matrix that will build and test the program on different OS versions. The first workflow is triggered when there are any edits to the Branch Protection Rule and is set up as a cron job to run every Monday at 8:30 am. The second and third workflows are triggered whenever a Pull Request is created or edit is pushed to the Main Branch. The third workflow also will build when there are open Pull Requests. 
 
-A limitation of using Github Actions is that it only allows for 3,000 minutes per month on Private Repositories. In a professional setting, a Private Repository is preferred since some businesses are selling a service their program provides. In our instance, it was preferred to keep the repository private, however, we are now limited to a maximum time our Github Actions have to build the workflows. To test and build the changes made to the Workflow files required a lot of failing builds to determine the reason for the failure. In doing this, we quickly used a lot of minutes given in the Github Actions plan. For a professional workplace, this limitation could be expensive due to the number of changes the code endures. Due to this limitation, the cron job may be disabled on Workflow 1.
+A limitation of using Github Actions is that it only allows for 3,000 minutes per month on Private Repositories. In a professional setting, a Private Repository is preferred since some businesses are selling a service their program provides. In our instance, it was preferred to keep the repository private, however, we are now limited to a maximum time our Github Actions have to build the workflows. To test and build the changes made to the Workflow files required a lot of failing builds and troubleshooting to determine the reason for the failure. In doing this, we quickly used a lot of minutes given in the Github Actions plan. For a professional workplace, this limitation could be expensive due to the number of changes the code endures. Due to this limitation, the cron job is disabled on Workflow 1 and will not run on Monday February 28. But will run properly once the month resets. 
 
 
 ## CI Workflows
@@ -42,9 +42,9 @@ Once the changes are finalized the changes can be committed and pushed to the Ma
 ![](https://user-images.githubusercontent.com/49790257/155460414-655f1df1-1f9d-4d40-b6be-cb5d9c0f6597.png)
 In Github, a Pull Request is now made to merge the changes from the local branch onto Main. 
 The below image shows how the Workflow 2 & 3 are triggered to ensure the build and tests run successfully. 
-https://user-images.githubusercontent.com/49790257/155460448-4061a33d-2592-4621-a3f1-9148fcba9952.png
+![](https://user-images.githubusercontent.com/49790257/155460448-4061a33d-2592-4621-a3f1-9148fcba9952.png)
 Once successful, another team member will review and approve the changes made. Once approved and merged, the Pull Request will again do another build. The image below shows that Workflow 2 & 3 were again triggered by the merge. Ensuring the build and tests were successful with the new changes. 
-https://user-images.githubusercontent.com/49790257/155461012-dc74729a-97f8-435b-aa63-6879419ece33.png
+![](https://user-images.githubusercontent.com/49790257/155461012-dc74729a-97f8-435b-aa63-6879419ece33.png)
 
 If there are any comments made to the PR, the user will then update their branch with those comments and re-push. This will again trigger a build for Workflow 2 & 3 until it is merged. 
 
