@@ -48,11 +48,13 @@ Once successful, another team member will review and approve the changes made. O
 
 If there are any comments made to the PR, the user will then update their branch with those comments and re-push. This will again trigger a build for Workflow 2 & 3 until it is merged. 
 Below is an image that outlines the control flow for the Workflow 2 & 3. Both workflow 2 & 3 have the same control flow because they are triggered on Push to Main branch and Pull Request on Main branch. 
+![](https://user-images.githubusercontent.com/49790257/155465964-1d47eb54-6982-477b-b0d8-2b4c658d1485.jpg)
 
 **For Triggering Workflow 1:**    
 To trigger Workflow 1, changes to a Branch Protection Rule will automatically trigger the Workflow 1 in Github Actions. 
 Workflow 1 is also setup as a cron job. It will build and test the Freeplane Repository every Monday at 8:30 am. This workflow is useful in a professional setting, since it allows for continuous integration and checks for any maintenance needed on the code. 
 Below is an image that outlines the control flow for Workflow 1.
+![](https://user-images.githubusercontent.com/49790257/155465714-0ff1d2ad-e367-4d70-aad2-f6dd8e1308be.jpg)
 
 ## Team Work Log
 **A log book that tracks our work times and tasks performed of all work that team members.**
