@@ -37,7 +37,8 @@ The third workflow then uses a Matrix Build to build and test the most recent OS
 
 ## CI Change Scenario
 **(describe a sample scenario with screen shots that shows the CI workflows at work)**
-
+For Triggering Workflows 2 & 3:
+![](https://user-images.githubusercontent.com/49790257/155460414-655f1df1-1f9d-4d40-b6be-cb5d9c0f6597.png)
 
 ## Team Work Log
 **A log book that tracks our work times and tasks performed of all work that team members.**
