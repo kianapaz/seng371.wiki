@@ -38,7 +38,7 @@ The third workflow then uses a Matrix Build to build and test the most recent OS
 ## CI Change Scenario
 **For Triggering Workflows 2 & 3:**   
 To begin, a branch is created locally. On this branch, file changes are made, including additions or deletions. 
-Once the changes are finalized the changes can be committed and pushed to the Main Branch. 
+Once the changes are finalized the changes can be committed and pushed to the Main Branch. The screenshot below includes the current branch is being pushed to the Main branch. 
 ![](https://user-images.githubusercontent.com/49790257/155460414-655f1df1-1f9d-4d40-b6be-cb5d9c0f6597.png)
 In Github, a Pull Request is now made to merge the changes from the local branch onto Main. 
 The below image shows how the Workflow 2 & 3 are triggered to ensure the build and tests run successfully. 
