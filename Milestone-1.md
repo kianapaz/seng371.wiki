@@ -49,8 +49,10 @@ Once successful, another team member will review and approve the changes made. O
 ![](https://user-images.githubusercontent.com/49790257/155461012-dc74729a-97f8-435b-aa63-6879419ece33.png)
 
 If there are any comments made to the PR, the user will then update their branch with those comments and re-push. This will again trigger a build for Workflow 2 & 3 until it is merged. 
-Below is an image that outlines the control flow for Workflow 2 & 3. Both workflow 2 & 3 have the same control flow because they are triggered on Push to the Main branch and Pull Request on the Main branch. 
+Below is an image that outlines the control flow for Workflow 2 & 3. Both workflow 2 & 3 have the same control flow because they are triggered on Push to the Main branch and Pull Request on the Main branch.  
+
 ![](https://user-images.githubusercontent.com/49790257/155465964-1d47eb54-6982-477b-b0d8-2b4c658d1485.jpg)
+  
 
 **For Triggering Workflow 1:**    
 To trigger Workflow 1, changes to a Branch Protection Rule will automatically trigger Workflow 1 in Github Actions. If a person edits the Branch Protection rule with any additions or deletions, it will trigger the build. This ensures that the changes are tracked continuously.
