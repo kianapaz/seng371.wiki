@@ -23,6 +23,8 @@ All three workflow files contain a Build Matrix that will build and test the pro
 
 A limitation of using Github Actions is that it only allows for 3,000 minutes per month on Private Repositories. In a professional setting, a Private Repository is preferred since some businesses are selling a service their program provides. In our instance, it was preferred to keep the repository private, however, we were limited to a maximum time our Github Actions have to build the workflows. To test and build the changes made to the Workflow files required a lot of failing builds and troubleshooting to determine the reason for the failure. In doing this, we quickly used a lot of minutes given in the Github Actions plan. For a professional workplace, this limitation could be expensive due to the number of changes the code endures. Due to this limitation, the repository was made public, as there is no minute limitation.
 
+To track these changes, the Kanban method was used. We used the Github Issues section as our Kanban board, where we added comments and addressed our remaining tasks for Milestone 1.
+
 
 ## CI Workflows
 **Workflow 1:**  
