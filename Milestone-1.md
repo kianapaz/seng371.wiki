@@ -51,10 +51,10 @@ Below is an image that outlines the control flow for Workflow 2 & 3. Both workfl
 ![](https://user-images.githubusercontent.com/49790257/155465964-1d47eb54-6982-477b-b0d8-2b4c658d1485.jpg)
 
 **For Triggering Workflow 1:**    
-To trigger Workflow 1, changes to a Branch Protection Rule will automatically trigger Workflow 1 in Github Actions. 
+To trigger Workflow 1, changes to a Branch Protection Rule will automatically trigger Workflow 1 in Github Actions. If a person edits the Branch Protection rule with any additions or deletions, it will trigger the build. This ensures that the changes are tracked continuously.
 Workflow 1 is also set up as a cron job. It will build and test the Freeplane Repository every Friday at 8:30 am. This workflow is useful in a professional setting since it allows for continuous integration and checks for any maintenance needed on the code. 
 Below is an image that outlines the control flow for Workflow 1.
-![](https://user-images.githubusercontent.com/49790257/155465714-0ff1d2ad-e367-4d70-aad2-f6dd8e1308be.jpg)
+![](https://user-images.githubusercontent.com/49790257/155644889-336be189-9dd2-4827-81f3-e8fc3c374475.jpg)
 
 ## Team Work Log
 **A log book that tracks our work times and tasks performed of all work that team members.**
