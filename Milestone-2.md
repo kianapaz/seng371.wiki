@@ -1,6 +1,8 @@
 ## Introduction
 description of chosen project
 
+We decided to reuse our project from milestone 1, the open source project Freeplane.
+
 ## Code Smells
 describe the identified code smells and how you identified them
 
