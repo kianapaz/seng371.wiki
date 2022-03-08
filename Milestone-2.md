@@ -1,7 +1,7 @@
 ## Introduction
 description of chosen project
 
-We decided to reuse our project from milestone 1, the open source project, Freeplane.
+We decided to reuse our project from milestone 1, the open source project, Freeplane. Freeplane is an open source application that makes it easier to create, edit, view and share mind maps. It is a java-based application that runs on Linux, Windows and MacOS.
 
 ## Code Smells
 describe the identified code smells and how you identified them
