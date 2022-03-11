@@ -25,3 +25,5 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 20 minutes: Filing in the Milestone 2 section with the initial information.
 - 1 Hour: Looking into the code of the Freeplane Repository and searching through each file to find examples of code smells. 
 ### Ama
+- 30 mins: Filling out introduction of milestone 2 report
+- 1 hour: Looking for code smells in Freeplane Repository, searching through each file.
