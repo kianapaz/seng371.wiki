@@ -17,5 +17,6 @@ Refactoring 1: describe the planned refactoring, describe which steps where perf
 A log book that tracks our work times and tasks performed of all work that team members.
 
 ### Austin
+- 1 Hour: Researching topics related to Unit tests. 
 ### Kiana
 ### Ama
