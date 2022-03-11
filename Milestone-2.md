@@ -6,6 +6,8 @@ We decided to reuse our project from milestone 1, the open source project, Freep
 ## Code Smells
 describe the identified code smells and how you identified them
 
+Code Smells are not very apparent when skimming through a repository. In order to find examples of code smell, we had to search through the java files and read through the code to understand what the file was doing. 
+
 ## Testing Code
 describe the coverage of the impacted code and any tests that you needed to add
 
@@ -19,4 +21,5 @@ A log book that tracks our work times and tasks performed of all work that team 
 ### Austin
 - 1 Hour: Researching topics related to Unit tests. 
 ### Kiana
+- 1 Hour: Looking into the code of the Freeplane Repository and searching through each file to find examples of code smells. 
 ### Ama
