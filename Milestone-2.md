@@ -19,7 +19,8 @@ Refactoring 1: describe the planned refactoring, describe which steps where perf
 A log book that tracks our work times and tasks performed of all work that team members.
 
 ### Austin
-- 1 Hour: Researching topics related to the JUnit tests used in Freeplane. 
+- 1 Hour: Researching topics related to the JUnit tests used in Freeplane.
+- 1 Hour: Setting up the repo locally and running the JUnit test files.
 ### Kiana
 - 20 minutes: Filing in the Milestone 2 section with the initial information.
 - 1 Hour: Looking into the code of the Freeplane Repository and searching through each file to find examples of code smells. 
