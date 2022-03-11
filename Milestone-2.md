@@ -6,7 +6,7 @@ We decided to reuse our project from milestone 1, the open source project, Freep
 ## Code Smells
 describe the identified code smells and how you identified them
 
-Code Smells are not very apparent when skimming through a repository. In order to find examples of code smell, we had to search through the java files and read through the code to understand what the file was doing. A useful tool to find and refactor the code smells, was using an IDE, specifically Eclipse. The repository was previously built to be compatible with Eclipse to optimize its tools. To better understand the Freeplane code and search through the code, the Eclipse IDE was setup and allowed for easier testing.  
+Code Smells are not very apparent when skimming through a repository. In order to find examples of code smell, we had to search through the java files and read through the code to understand what the file was doing. A useful tool to find and refactor the code smells, was using an IDE, specifically IntelliJ. The repository was previously built to be compatible with Eclipse to optimize its tools. To better understand the Freeplane code and search through the code, the IntelliJ IDE was setup and allowed for easier testing.  Originally there is a builder file for easy usage meant for Eclipse, but Eclipse was not compatible with the current project due to a missing Eclipse build file, IntelliJ was used instead and allowed for us to do an initial run through and ensure the tests already created were successful. 
 
 ## Testing Code
 describe the coverage of the impacted code and any tests that you needed to add
