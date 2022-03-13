@@ -22,6 +22,7 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 1 Hour: Researching topics related to the JUnit tests used in Freeplane.
 - 1 Hour: Setting up the repo locally and running the JUnit test files.
 - 1 Hour: Scanned the Java files in the freeplane directory for code smells. Found a bunch of Bloater: Long Method ones, but only created an issue for one. Wanted to wait and see if other code smells were present.
+- 30 minutes: Searched more files for other types of code smells, but was unsuccessful, therefore added another bloater code smell to bring our total to 4 code smells found.
 ### Kiana
 - 20 minutes: Filing in the Milestone 2 section with the initial information.
 - 1 Hour: Looking into the code of the Freeplane Repository and searching through each file to find examples of code smells.
