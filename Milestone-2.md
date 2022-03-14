@@ -1,7 +1,9 @@
 ## Introduction
 description of chosen project
 
-We decided to reuse our project from milestone 1, the open source project, Freeplane. Freeplane is an open source application that makes it easier to create, edit, view and share mind maps. It is a java-based application that runs on Linux, Windows and MacOS.
+We decided to reuse our project from milestone 1, the open source project, Freeplane. Freeplane is an open source application that makes it easier to create, edit, view and share mind maps. It is a java-based application that runs on Linux, Windows and MacOS. 
+
+We have implemented continuous integration on Freeplane by adding multiple workflows and a continuous integration script to the repository. Freeplane has a lot of java files and code. With this, there is bound to be some code smells in some files. The goal of this milestone is to identify some code smells and refractor them. 
 
 ## Code Smells
 describe the identified code smells and how you identified them
