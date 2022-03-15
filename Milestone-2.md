@@ -22,6 +22,12 @@ describe the coverage of the impacted code and any tests that you needed to add
 (include a subsection for each code smell)
 Refactoring 1: describe the planned refactoring, describe which steps where performed and how (e.g., using the IDE). Use screen shots where appropriate. Describe an assessment of the merit of the result.  Demonstrate that the refactoring has not broken the software (run the unit tests)
 
+### Bloater: Long Method
+
+### Dispensables: Duplicate Code
+
+### Bloater: Long Method 2
+
 ## Team Work Log
 A log book that tracks our work times and tasks performed of all work that team members.
 
@@ -31,7 +37,7 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 1 Hour: Scanned the Java files in the freeplane directory for code smells. Found a bunch of Bloater: Long Method ones, but only created an issue for one. Wanted to wait and see if other code smells were present.
 - 30 minutes: Searched more files for other types of code smells, but was unsuccessful, therefore added another bloater code smell to bring our total to 4 code smells found.
 - 2 Hours: Refactored all 3 (Long Method, Duplicate Code, and Long Method 2) code smells that were discovered.
-- 30 minutes: Created the Pull Request for the refactored code, Closed all the relevant issues, Updated the Kanban board.
+- 30 minutes: Created the Pull Request for the refactored code, Closed all the relevant issues, Updated the Kanban board, Updating the Wiki page.
 ### Kiana
 - 20 minutes: Filing in the Milestone 2 section with the initial information.
 - 1 Hour: Looking into the code of the Freeplane Repository and searching through each file to find examples of code smells.
