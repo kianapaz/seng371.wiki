@@ -10,7 +10,7 @@ describe the identified code smells and how you identified them
 
 Code Smells are not very apparent when skimming through a repository. In order to find examples of code smell, we had to search through the Java files and read through the code to understand what the file was doing. A useful tool to find and refactor the code smells, was using an IDE, specifically IntelliJ. The repository was previously built to be compatible with Eclipse to optimize its tools. To better understand the Freeplane code and search through the code, the IntelliJ IDE was setup and allowed for easier testing.  Originally there is a builder file for easy usage meant for Eclipse, but Eclipse was not compatible with the current project due to a missing Eclipse build file, IntelliJ was used instead and allowed for us to do an initial run through and ensure the tests already created were successful.  
  
-In order to search for examples of Code Smells, we had to individually search each Java file and determine if we believed the code needed refactoring. It was difficult because this Open Source Project makes use of Google Guice Imports which can be confusing when seeing when and where a method is called. However, the imports use `Override` and `Injects` which automatically use the method in a specific order. 
+In order to search for examples of Code Smells, we had to individually search each Java file and determine if we believed the code needed refactoring. It was difficult because this Open Source Project makes use of Google Guice Imports which can be confusing when seeing when and where a method is called. However, the imports use `Override` and `Injects` which tells the program how to inject dependencies. The code itself contains methods and `@Override` methods within. This complicates the code since it was placed in that order for a specific reason and called upon in a specific order. 
 
 ## Testing Code
 describe the coverage of the impacted code and any tests that you needed to add
@@ -31,6 +31,7 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 20 minutes: Filing in the Milestone 2 section with the initial information.
 - 1 Hour: Looking into the code of the Freeplane Repository and searching through each file to find examples of code smells.
 - 1 Hour: Scanned the Java files in the freeplane directory for code smells. Found a bunch of Bloater: Long Method ones, but Austin already created an issue for one. Discovered possibly a Dispensable: Dead Code smell and created an issue for this section of code. 
+- 1 Hour: Making additions to Milestone 2 Wiki, and creating new tests for the Code Smells determined. 
 ### Ama
 - 30 mins: Filling out introduction of milestone 2 report
 - 1 hour: Looking for code smells in Freeplane Repository, searching through each file.
