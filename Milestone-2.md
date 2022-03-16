@@ -53,3 +53,4 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 30 mins: Filling out introduction of milestone 2 report
 - 1 hour: Looking for code smells in Freeplane Repository, searching through each file.
 - 1 hour: Searching through java files for code smells. Found an instance of a Dispensable: Code Duplicate and created an issue for the code smell
+- 1 hour: Updating Milestone 2 wiki with code smell information
