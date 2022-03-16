@@ -41,6 +41,22 @@ Austin was able to replace the 26 lines of code in `layoutContainer` with 6 line
 The `showUpdateDialog` had two duplicate chunks of code. These chunks of code were adding headers, changing the log buttons and updating the Freeplane's labels.
 
 ### Bloater: Long Method 2
+We discover that the method `createAddIns` was bloated with code that was executing the `modeController.addAction()` method, but with different parameters being passed with `addAction()`. Austin analyzed this code to determine the best refactoring method, he concluded that, once again, the `Extract Method` approach was best. This was because `modeController.addAction()` was sprinkled all over the `createAddIns` method due to its new parameters being initialized.
+
+Using VSCode to edit the code Austin had to first determine which type of object `addAction` takes. Determining this would dictate which type of data structure he could use. Upon hovering over `addAction` within VSCode Austin learned that `addAction` accepts objects of type `AFreeplaneAction` as its parameter. With this knowledge Austin decided the best approach was to store all the parameters within a `AFreeplaneAction` array and created the method `modeActionAddition`. The `modeActionAddition` method takes a `AFreeplaneAction` array called `addThese` as its parameter. A for-loop then iterates over all the elements, `i < addThese.length`, of the `addThese` array and executes the following code, `modeController.addAction(addThese[i])`{:.java}. With this new method Austin was able to replace 18 lines of code with 6 lines. However, for readability purposes some of the initialized arrays have their values on separate lines instead of one. Here is an example of such an array,
+```java
+AFreeplaneAction[] actionsToAddTwo = new AFreeplaneAction[]{
+             new IconSelectionPlugin(),
+             new NewParentNode(),
+             new SaveAll(),
+             new SortNodes(),
+             new SplitNode()    
+       };
+```
+instead of this,
+```java
+AFreeplaneAction[] actionsToAddTwo = new AFreeplaneAction[]{new IconSelectionPlugin(), new NewParentNode(), new SaveAll(), new SortNodes(), new SplitNode()};
+```
 
 ## Team Work Log
 A log book that tracks our work times and tasks performed of all work that team members.
