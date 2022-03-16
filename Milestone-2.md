@@ -23,6 +23,11 @@ describe the coverage of the impacted code and any tests that you needed to add
 Refactoring 1: describe the planned refactoring, describe which steps where performed and how (e.g., using the IDE). Use screen shots where appropriate. Describe an assessment of the merit of the result.  Demonstrate that the refactoring has not broken the software (run the unit tests)
 
 ### Bloater: Long Method
+The method `layoutContainer` contained two chunks of code which were updating a `Component center` values for the North, South, East, and West positions if their initially calculated values were 0. Theses updates were in pairs North and South, East and West. Austin noticed this and deduced that `layoutContainer` could be refactored with using the `Extract Method` approach, which reduce the bloat while also improving the readability.
+
+<Maybe have an image here of the code?>
+
+For the first step Austin examined the code in its current state, using VSCode, to determine which parts were similar and which were different. This part was crucial in determining the new method's parameters, as he didn't want to create the code smell `Long Parameter List` accidentally. Austin decided to create a method which took in the following 5 parameters: `Component[] cardinals`, `int[] cardinalValues`, `int minimumCenterValue`, `Component centerComp`, `boolean northSouth`. Austin was able to replace the 26 lines of code in `layoutContainer` with 6 lines. However, the 26 lines of code were moved into his newly created private method `cardinalAdjustments`. Austin couldn't reduce the code anymore due to North, South, East, and West requiring specific methods themselves. Nevertheless, Austin was able to successfully reduce the bloat of `layoutContainer` by 20 lines of code.
 
 ### Dispensables: Duplicate Code
 
@@ -38,6 +43,7 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 30 minutes: Searched more files for other types of code smells, but was unsuccessful, therefore added another bloater code smell to bring our total to 4 code smells found.
 - 2 Hours: Refactored all 3 (Long Method, Duplicate Code, and Long Method 2) code smells that were discovered.
 - 30 minutes: Created the Pull Request for the refactored code, Closed all the relevant issues, Updated the Kanban board, Updating the Wiki page.
+- 30 minutes: Writing the Bloater: Long Method information on the planned refactoring and the steps performed.
 ### Kiana
 - 20 minutes: Filing in the Milestone 2 section with the initial information.
 - 1 Hour: Looking into the code of the Freeplane Repository and searching through each file to find examples of code smells.
