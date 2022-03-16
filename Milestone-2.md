@@ -36,7 +36,19 @@ boolean northSouth
 Austin was able to replace the 26 lines of code in `layoutContainer` with 6 lines. However, the 26 lines of code were moved into his newly created private method `cardinalAdjustments`. Austin couldn't reduce the code anymore due to North, South, East, and West requiring specific methods themselves. Nevertheless, Austin was able to successfully reduce the bloat of `layoutContainer` by 20 lines of code.
 
 ### Dispensables: Duplicate Code
-The `showUpdateDialog` had two duplicate chunks of code. These chunks of code were adding headers, changing the log buttons and updating the Freeplane's labels.
+Ama discovered that the method `showUpdateDialog` contained two sections of code that were nearly identical. The only difference between the two sections were the `Component` objects being passed, but both sections were adding 5 items to the `gridPane` variable. Adding headers, changing log buttons and updating the Freeplane’s labels were the items being added to `gridPane`. Austin analyzed these two code sections to determine which refactoring method would be best. He determined that the `Extract Method` refactoring would be the most simplistic and beneficial method.
+
+Using VSCode Austin was able to determine which objects `gridPane.add()` took as a parameter. The `gridPane` is an object with type `JPanel` and `add()` takes two parameters, one is a `Component` and the other is a general `Object`. The general `Object` that was being passed was a variable `c` with an object type of `GridBarConstraints`, and this variable was passed to all the `gridPane.add()`. Whereas, the `Component` object was different for each call of `gridPane.add()`. Therefore, Austin created the `addItemsToGridBag` method which took the following 3 parameters:
+```java
+final GridBagContraints gBag,
+final JPanel gPane,
+Component[] pComp
+
+// method call of Austin’s function
+addItemsToGridBag(c, gridPane, paneComponents);
+```
+the `paneComponents` is a `Component` array which stored the 5 components that were initially being passed to `gridPane.add()`. Austin’s method was able to replace 20 lines of code from `showUpdateDialog` with 8 lines of code. 
+
 
 ### Bloater: Long Method 2
 We discover that the method `createAddIns` was bloated with code that was executing the `modeController.addAction()` method, but with different parameters being passed with `addAction()`. Austin analyzed this code to determine the best refactoring method, he concluded that, once again, the `Extract Method` approach was best. This was because `modeController.addAction()` was sprinkled all over the `createAddIns` method due to its new parameters being initialized.
@@ -68,6 +80,7 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 30 minutes: Created the Pull Request for the refactored code, Closed all the relevant issues, Updated the Kanban board, Updating the Wiki page.
 - 30 minutes: Writing the Bloater: Long Method information on the planned refactoring and the steps performed.
 - 40 minutes: Writing the Bloater: Long Method 2 information on the planned refactoring and the steps performed. Added Formatting to both Bloater sections.
+- 30 minutes: Added the information on the planned refactoring and the steps performed to the Dispensables: Duplicate Code section
 ### Kiana
 - 20 minutes: Filing in the Milestone 2 section with the initial information.
 - 1 Hour: Looking into the code of the Freeplane Repository and searching through each file to find examples of code smells.
