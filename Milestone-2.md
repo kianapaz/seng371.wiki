@@ -30,6 +30,7 @@ The method `layoutContainer` contained two chunks of code which were updating a 
 For the first step Austin examined the code in its current state, using VSCode, to determine which parts were similar and which were different. This part was crucial in determining the new method's parameters, as he didn't want to create the code smell `Long Parameter List` accidentally. Austin decided to create a method which took in the following 5 parameters: `Component[] cardinals`, `int[] cardinalValues`, `int minimumCenterValue`, `Component centerComp`, `boolean northSouth`. Austin was able to replace the 26 lines of code in `layoutContainer` with 6 lines. However, the 26 lines of code were moved into his newly created private method `cardinalAdjustments`. Austin couldn't reduce the code anymore due to North, South, East, and West requiring specific methods themselves. Nevertheless, Austin was able to successfully reduce the bloat of `layoutContainer` by 20 lines of code.
 
 ### Dispensables: Duplicate Code
+The `showUpdateDialog` two duplicate chunks of code. These chunks of code were adding headers, changing the log buttons and updating the Freeplane's labels.
 
 ### Bloater: Long Method 2
 
@@ -52,5 +53,5 @@ A log book that tracks our work times and tasks performed of all work that team 
 ### Ama
 - 30 mins: Filling out introduction of milestone 2 report
 - 1 hour: Looking for code smells in Freeplane Repository, searching through each file.
-- 1 hour: Searching through java files for code smells. Found an instance of a Dispensable: Code Duplicate and created an issue for the code smell
+- 1 hour: Searching through java files for code smells. Found an instance of a Dispensable: Code Duplicate and created an issue for the code smell and added it to the kanban.
 - 1 hour: Updating Milestone 2 wiki with code smell information
