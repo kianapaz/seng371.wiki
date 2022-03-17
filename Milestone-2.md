@@ -83,6 +83,7 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 1 Hour: Looking into the code of the Freeplane Repository and searching through each file to find examples of code smells.
 - 1 Hour: Scanned the Java files in the freeplane directory for code smells. Found a bunch of Bloater: Long Method ones, but Austin already created an issue for one. Discovered possibly a Dispensable: Dead Code smell and created an issue for this section of code. 
 - 1 Hour: Making additions to Milestone 2 Wiki, and creating new tests for the Code Smells determined. 
+- 2 Hours: Writing the tests to test the refactored code. Learning more about Junit and its implementations. Creating a new test file for each refactored file. Ran into issues when importing libraries, found I had to ensure the functions were public and static. Once that was sorted, I had to recreate a test environment. 
 ### Ama
 - 30 mins: Filling out introduction of milestone 2 report
 - 1 hour: Looking for code smells in Freeplane Repository, searching through each file.
