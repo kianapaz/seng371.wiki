@@ -15,8 +15,7 @@ To help search for code smells, Kiana imported the repository into IntelliJ. Usi
 
 
 ## Refactoring
-(include a subsection for each code smell)
-Refactoring 1: describe the planned refactoring, describe which steps where performed and how (e.g., using the IDE). Use screen shots where appropriate. Describe an assessment of the merit of the result.  Demonstrate that the refactoring has not broken the software (run the unit tests)
+Once the code smells were determined, it was Refactoring time. To begin this process, the repository was set up on a preferred IDE or code editor to then understand the code smell and create a better function to eliminate the code smells.
 
 ### Bloater: Long Method
 The method `layoutContainer` contained two chunks of code which were updating a `Component center` values for the North, South, East, and West positions if their initially calculated values were 0. Theses updates were in pairs North and South, East and West. Austin noticed this and deduced that `layoutContainer` could be refactored with using the `Extract Method` approach, which reduce the bloat while also improving the readability.
