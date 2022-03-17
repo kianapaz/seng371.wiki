@@ -156,9 +156,10 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 30 minutes: Searched more files for other types of code smells, but was unsuccessful, therefore added another bloater code smell to bring our total to 4 code smells found.
 - 2 Hours: Refactored all 3 (Long Method, Duplicate Code, and Long Method 2) code smells that were discovered.
 - 30 minutes: Created the Pull Request for the refactored code, Closed all the relevant issues, Updated the Kanban board, Updating the Wiki page.
-- 30 minutes: Writing the Bloater: Long Method information on the planned refactoring and the steps performed.
-- 40 minutes: Writing the Bloater: Long Method 2 information on the planned refactoring and the steps performed. Added Formatting to both Bloater sections.
-- 30 minutes: Added the information on the planned refactoring and the steps performed to the Dispensables: Duplicate Code section
+- 50 minutes: Writing the Bloater: Long Method information on the planned refactoring and the steps performed.
+- 50 minutes: Writing the Bloater: Long Method 2 information on the planned refactoring and the steps performed. Added Formatting to both Bloater sections.
+- 50 minutes: Added the information on the planned refactoring and the steps performed to the Dispensables: Duplicate Code section
+- 20 minutes: Final read over of Wiki page.
 ### Kiana
 - 20 minutes: Filing in the Milestone 2 section with the initial information.
 - 1 Hour: Looking into the code of the Freeplane Repository and searching through each file to find examples of code smells.
