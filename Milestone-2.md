@@ -66,6 +66,12 @@ AFreeplaneAction[] actionsToAddTwo = new AFreeplaneAction[]{new IconSelectionPlu
 ## Testing Code
 Once the code was refactored, Kiana took the changes and imported them into the IntelliJ IDE. From this point, it was much easier to understand the code and navigate to the newly created test files. The first step was to examine the refactored code and compare to the original code. Once there was an idea on what the changes have done and how to implement new changes it was time to begin testing. 
 
+To test the code, the IntelliJ IDE has a `Run All Tests` feature that can run all the tests and display if any are failing. 
+![](https://user-images.githubusercontent.com/49790257/158737583-4fce184c-9cb9-4bc7-80b9-df6c21d1eb97.png)
+This feature was utilized throughout the entire testing process because it shows exactly where a test would fail and why it failed. In this case all the tests were successful before the test additions and after the test additions. 
+![](https://user-images.githubusercontent.com/49790257/158737644-6c6fe3b1-cb8d-48f1-a49b-19ac6e80fb6f.png)
+This image shows that after all the tests were added the 267 total tests were successful. 
+
 ### Bloater: Long Method - BorderLayoutTest
 The test, `BorderLayoutTest` was the second test file created to test the refactored code. At first, the test appeared to be straightforward. The refactored function `cardinalAdjustments` also had to be adjusted to be `public static` for it to be called in the test file. To test the function, Kiana had to re-create the environment in which the refactored function was used for. Kiana copied a test environment in initializing the variables:
 ```java
