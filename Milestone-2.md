@@ -106,8 +106,10 @@ This is an image demonstrating that the test passed, and the refactored code was
 
 
 ### Bloater: Long Method 2 - MModeControllerTest
-This test, `MModeControllerTest` was by far the most difficult test for the refactored code. The initial steps for setup were the same. The refactored function `modeActionAddition` was changed to be `public static`, to allow for the test function to call and test this function. Once the environment was set up, the refactored function was then called. But the test file kept throwing a `NullPointerException`.  
+This test, `MModeControllerTest` was by far the most difficult test for the refactored code. The initial steps for setup were the same. The refactored function `modeActionAddition` was changed to be `public static`, to allow for the test function to call and test this function. Once the environment was set up, the refactored function was then called. But the test file kept throwing a `NullPointerException`.
+  
 Kiana again searched the internet and believe that it was the environment setup that was incorrect. There wasn't any luck found googling a solution. Kiana then searched the IDE for the same implementations in the repository, and found that it was this line of code throwing the exception: `MModeController modeController = new MModeController(controller);`. This line of code should've properly functioned but was not. It was found in the other files that it appeared that the `super()` calls were called before the data was initialized, causing this exception. However, Kiana found that it was in fact the code in the repository that was not functioning correctly. This was quite time-consuming to find the root problem as well as determine that it was in fact the code `MModeController` and not the implementation that was causing the issue.  
+
 Kiana spent some time trying to fix the problem but to no avail. She then changed her direction and created another refactored function `modeActionAdditionController` that used a `Controller control` as opposed to the `MModeController`.
 The original refactored function that is used: 
 ```java
@@ -127,7 +129,9 @@ The newly created function alongside the other refactored function:
 ``` 
 The `modeActionAdditionController` was also used as a refactored function, and replaced other calls that are
 `controller.addAction();`, whereas the `modeActionAddition` replaced the function calls `modeController.addAction();`.
-This function was then tested in the test file instead. Kiana found it was completely successful, which shows that the refactored function is working how it was intended. Overall, in a real world application the MModeController problem would be solved and the test function would also call the other refactored function. However, this was too time consuming and too much to learn in a short period of time, especially since we had to learn all about the code and how it was functioning. 
+This function was then tested in the test file instead. Kiana found it was completely successful, which shows that the refactored function is working how it was intended.  
+
+Overall, in a real world application the MModeController problem would be solved and the test function would also call the other refactored function. However, this was too time consuming and too much to learn in a short period of time, especially since we had to learn all about the code and how it was functioning. 
 Below is an image of the test running successfully and testing the second refactored function created. 
 ![](https://user-images.githubusercontent.com/49790257/158739778-c070aea6-abcd-4528-8817-a5cc4e59c630.png)
 
