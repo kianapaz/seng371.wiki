@@ -5,15 +5,14 @@ We decided to reuse our project from milestone 1, the open-source project, Freep
 In Milestone 1, Continuous Integration was implemented to the Freeplane repository. Multiple workflow files were added to the repository that tracks and runs Github Actions, for Continuous Integration. Freeplane is a large Open Source project, where it is bound to have deprecated code and code smells. The goal of Milestone 2 is to identify examples of code smells then refactor and test the refactored code.
 
 ## Code Smells
-Code Smells are not very apparent when skimming through a repository. In order to find examples of code smell, we had to search through the Java files and read through the code to understand what the file was doing. A useful tool to find and refactor the code smells, was using an IDE, specifically IntelliJ. The repository was previously built to be compatible with Eclipse to optimize its tools. To better understand the Freeplane code and search through the code, the IntelliJ IDE was setup and allowed for easier testing.  Originally there is a builder file for easy usage meant for Eclipse, but Eclipse was not compatible with the current project due to a missing Eclipse build file, IntelliJ was used instead and allowed for us to do an initial run through and ensure the tests already created were successful.  
+Code Smells are not very apparent when skimming through a repository. In order to find examples of code smell, we had to search through the Java files and read through the code to understand what the file was doing. A useful tool to find and refactor the code smells was using an IDE, specifically IntelliJ. The repository was previously built to be compatible with Eclipse to optimize its tools. To better understand the Freeplane code and search through the code, the IntelliJ IDE was set up and allowed for easier testing.  Originally there is a builder file for easy usage meant for Eclipse, but Eclipse was not compatible with the current project due to a missing Eclipse build file, IntelliJ was used instead and allowed for us to do an initial run through and ensure the tests already created were successful.  
  
-In order to search for examples of Code Smells, we had to individually search each Java file and determine if we believed the code needed refactoring. It was difficult because this Open Source Project makes use of Google Guice Imports which can be confusing when seeing when and where a method is called. However, the imports use `Override` and `Injects` which tells the program how to inject dependencies. The code itself contains methods and `@Override` methods within. This complicates the code since it was placed in that order for a specific reason and called upon in a specific order.  
+In order to search for examples of Code Smells, we had to individually search each Java file and determine if we believed the code needed refactoring. It was difficult because this Open Source Project makes use of Google Guice Imports which can be confusing when seeing when and where a method is called. However, the imports use `Override` and `Injects` which tell the program how to inject dependencies. The code itself contains methods and `@Override` methods within. This complicates the code since it was placed in that order for a specific reason and called upon in a specific order.  
 
-The Open Source project has several Bloated examples of Code Smells. For this Milestone we only choose two examples. We found examples of Code Smells: Dispensables, where the code is not in use or is duplicated. These code smells are easier to find because they are evident. 
+The Open Source project has several Bloated and Dispensable examples of Code Smells. For this Milestone, we only choose two examples. We found examples of Code Smells: Dispensables, where the code is not in use, i.e. dead code,  or the code is duplicated. These code smells are easier to find because they are evident. Another code smell that was apparent in the repository was Bloaters: Long Methods. These methods were very verbose and were separated into methods to easier read the code. 
 
+To help search for code smells, Kiana imported the repository into IntelliJ. Using this IDE, it was easier to run all the tests as well as search each file for duplicate code, long methods, dead code as well as search for other code smells. There wasn't much luck in finding more code smells without spending a long time trying to understand the code and each function. 
 
-## Testing Code
-describe the coverage of the impacted code and any tests that you needed to add
 
 ## Refactoring
 (include a subsection for each code smell)
@@ -64,6 +63,10 @@ instead of this,
 ```java
 AFreeplaneAction[] actionsToAddTwo = new AFreeplaneAction[]{new IconSelectionPlugin(), new NewParentNode(), new SaveAll(), new SortNodes(), new SplitNode()};
 ```
+
+## Testing Code
+describe the coverage of the impacted code and any tests that you needed to add
+
 
 ## Team Work Log
 A log book that tracks our work times and tasks performed of all work that team members.
