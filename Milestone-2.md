@@ -128,12 +128,14 @@ The newly created function alongside the other refactored function:
 	}
 ``` 
 The `modeActionAdditionController` was also used as a refactored function, and replaced other calls that are
-`controller.addAction();`, whereas the `modeActionAddition` replaced the function calls `modeController.addAction();`.
+`controller.addAction();`, whereas the `modeActionAddition` replaced the function calls `modeController.addAction();`. Kiana refactored other portions of the file for easier readability by re-arranging the function calls, variable initializations and adding white space. 
 This function was then tested in the test file instead. Kiana found it was completely successful, which shows that the refactored function is working how it was intended.  
 
-Overall, in a real world application the MModeController problem would be solved and the test function would also call the other refactored function. However, this was too time consuming and too much to learn in a short period of time, especially since we had to learn all about the code and how it was functioning. 
+Overall, in a real-world application, the MModeController problem would be solved and the test function would also call the other refactored function. However, this was too time-consuming and too much to learn in a short period of time, especially since we had to learn all about the code and how it was functioning. 
 Below is an image of the test running successfully and testing the second refactored function created. 
 ![](https://user-images.githubusercontent.com/49790257/158739778-c070aea6-abcd-4528-8817-a5cc4e59c630.png)
+
+The testing position of Milestone 2 was a great learning experience on how not just refactoring code can be difficult. If a mock environment cannot properly recreate the refactored environment, then it isn't properly tested If the refactoring was successful. It is helpful to have a basic knowledge of Java and Junit tests to set up and test the refactored code. However, it is most difficult to test if the code in the repository doesn't function properly. This was the case found in `MModeControllerTest` file. But the refactored code was then also tested. 
 
 ## Team Work Log
 A log book that tracks our work times and tasks performed of all work that team members.
@@ -154,8 +156,10 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 1 Hour: Scanned the Java files in the freeplane directory for code smells. Found a bunch of Bloater: Long Method ones, but Austin already created an issue for one. Discovered possibly a Dispensable: Dead Code smell and created an issue for this section of code. 
 - 1 Hour: Making additions to Milestone 2 Wiki, and creating new tests for the Code Smells determined. 
 - 2 Hours: Writing the tests to test the refactored code. Learning more about Junit and its implementations. Creating a new test file for each refactored file. Ran into issues when importing libraries, found I had to ensure the functions were public and static. Once that was sorted, I had to recreate a test environment. 
+- 1 Hour: Spent the whole day trying to find why the test environment wasn't functioning properly, realized it was the code that wasn't running properly. But it wasn't straightforward to run and understand that it was not working properly. Created another refactored function that was testable. 
+- 1 Hour: Update the wiki to reflect what I learnt about creating the tests and ensuring the tests were working. Added images and code examples to display the testing process. 
 ### Ama
 - 30 mins: Filling out introduction of milestone 2 report
 - 1 hour: Looking for code smells in Freeplane Repository, searching through each file.
-- 1 hour: Searching through java files for code smells. Found an instance of a Dispensable: Code Duplicate and created an issue for the code smell and added it to the kanban.
-- 1 hour: Updating Milestone 2 wiki with code smell information
+- 1 hour: Searching through java files for code smells. Found an instance of a Dispensable: Code Duplicate and created an issue for the code smell and added it to the kanban. Found other instances of long methods.
+- 1 hour: Updating Milestone 2 wiki with code smell information as well as updating the introduction. 
