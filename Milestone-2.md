@@ -134,6 +134,10 @@ Overall, in a real-world application, the MModeController problem would be solve
 Below is an image of the test running successfully and testing the second refactored function created. 
 ![](https://user-images.githubusercontent.com/49790257/158739778-c070aea6-abcd-4528-8817-a5cc4e59c630.png)
 
+### Dispensables: Dead Code
+This refactoring is the easiest because dead code is commented out and is no longer in use. To refactor the code, the commented out portions are simply removed. The files then look cleaner and are easier to read and understand. There is no testing involved because the tests passed beforehand and continue to pass afterwards. 
+
+
 The testing position of Milestone 2 was a great learning experience on how not just refactoring code can be difficult. If a mock environment cannot properly recreate the refactored environment, then it isn't properly tested If the refactoring was successful. It is helpful to have a basic knowledge of Java and Junit tests to set up and test the refactored code. However, it is most difficult to test if the code in the repository doesn't function properly. This was the case found in `MModeControllerTest` file. But the refactored code was then also tested. 
 
 ## Team Work Log
