@@ -171,7 +171,7 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 30 mins: Filling out introduction of milestone 2 report
 - 1 hour: Looking for code smells in Freeplane Repository, searching through each file.
 - 1 hour: searching through each java file for code smell. Found other instances of long method for which Austin had created an issue.
-- 1 hour: Searching through java files for code smells. Found an instance of a Dispensable: Code Duplicate and created an issue for the code smell and added it to the kanban board. Analyzed the code and identified that refactoring could be done with "Extract method".
+- 2 hour: Searching through java files for code smells. Found an instance of a Dispensable: Code Duplicate and created an issue for the code smell and added it to the kanban board. Analyzed the code and identified that refactoring could be done with "Extract method".
 - 1 hour: Updating Milestone 2 wiki with code smell information as well as updating the introduction. 
 - 30 mins: Researching more on junit tests and how to implement them for the refactored code.
 - 1 hour: Overview of the final wiki page and making edits where needed.
