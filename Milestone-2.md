@@ -79,7 +79,8 @@ It took time searching the entire repository and all the uses throughout the rep
 ```java
 public class BorderLayoutTest extends BorderLayout {}
 ```
-This was the determined solution. Once the `extends BorderLayout` was implemented, Kiana was able to test the cardinal adjustments and assert if they were present after calling the refactored code. Once running the test file, the refactored function was successful and so was the test file. 
+This was the determined solution. Once the `extends BorderLayout` was implemented, Kiana was able to test the cardinal adjustments and assert if they were present after calling the refactored code. Once running the test file, the refactored function was successful and so was the test file. The below image shows the test file as well as its success after running. 
+![](https://user-images.githubusercontent.com/49790257/158739575-48d06ccc-dbf9-489b-ac40-f9d7ec7ce67e.png)
 
 ### Dispensables: Duplicate Code - UpdateCheckActionTest
 After examination, a test file, `UpdateCheckActionTest` was created. The tests used the Junit library because it was already used in the other test files in the Freeplane repository. The first step for the test file is to re-create the environment that uses the refactored code. In this test file, it was to use the newly created function `addItemsToGridBag` where it accepts a GridBagConstraint, JPanel, and a Component.  
