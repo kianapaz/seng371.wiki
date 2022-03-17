@@ -73,11 +73,18 @@ After examination, a test file was created. The tests used the Junit library bec
 The first issue encountered was that the function itself would not import. The IDE was unable to find the function and it was unclear why it couldn't. After some investigation and googling, Kiana determined it was because the function was private. After changing it to the public, it still ran into an issue, however, the IDE changed the function to be public static and this corrected these issues.
 Once the method was imported, the environment that calls the method had to be setup. In this case, Kiana made use of the Google Guice Imports and used a `@Before` method. This method runs beforehand every time this test is excuted. This is where it calls the refactored function.
 ```java
-@Before
+    @Before
     public void gridSetUp() {
         paneComponents = new Component[] {emptyLabel, emptyLabel, emptyLabel, emptyLabel, emptyLabel};
         addItemsToGridBag(gridConstraints, gridPane, paneComponents);
     }
+```
+The remainder of the test was relatively straightforward. The test now ensured the `addItemsToGridBag` function properly created and added items to the grid. In order to test these items, the `assert` tests were used. 
+```java
+        Arrays.stream(paneComponents).collect(Collectors.toList()).stream().forEach(value -> {
+            assertEquals(value.getAlignmentX(), 0.0, 0);
+            assertEquals(value.getAlignmentY(), 0.5, 0);
+        });
 ```
 ## Team Work Log
 A log book that tracks our work times and tasks performed of all work that team members.
