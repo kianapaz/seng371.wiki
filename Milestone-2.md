@@ -65,9 +65,20 @@ AFreeplaneAction[] actionsToAddTwo = new AFreeplaneAction[]{new IconSelectionPlu
 ```
 
 ## Testing Code
-describe the coverage of the impacted code and any tests that you needed to add
+Once the code was refactored, Kiana took the changes and imported them into the IntelliJ IDE. From this point, it was much easier to understand the code and navigate to the newly created test files. The first step was to examine the refactored code and compare to the original code. Once there was an idea on what the changes have done and how to implement new changes it was time to begin testing. 
 
+### Bloater: Long Method - UpdateCheckActionTest
+After examination, a test file was created. The tests used the Junit library because it was already used in the other test files in the Freeplane repository. The first step for the test file is to re-create the environment that uses the refactored code. In this test file, it was to use the newly created function `addItemsToGridBag` where it accepts a GridBagConstraint, JPanel, and a Component.  
 
+The first issue encountered was that the function itself would not import. The IDE was unable to find the function and it was unclear why it couldn't. After some investigation and googling, Kiana determined it was because the function was private. After changing it to the public, it still ran into an issue, however, the IDE changed the function to be public static and this corrected these issues.
+Once the method was imported, the environment that calls the method had to be setup. In this case, Kiana made use of the Google Guice Imports and used a `@Before` method. This method runs beforehand every time this test is excuted. This is where it calls the refactored function.
+```java
+@Before
+    public void gridSetUp() {
+        paneComponents = new Component[] {emptyLabel, emptyLabel, emptyLabel, emptyLabel, emptyLabel};
+        addItemsToGridBag(gridConstraints, gridPane, paneComponents);
+    }
+```
 ## Team Work Log
 A log book that tracks our work times and tasks performed of all work that team members.
 
