@@ -8,4 +8,4 @@ More information here: [[Milestone 1|Milestone 1]]
 Refactored code with code smells. Included Unit Tests. More information here: [[Milestone 2|Milestone 2]]
 
 ### Milestone 3
-To be filled in.
+Added Feature Implementation and/or Fixed Bugs for Freeplane. More information here: [[Milestone 3|Milestone 3]]
