@@ -1,17 +1,17 @@
-## Introduction: 
+## Introduction:
 description of chosen project
 
-## Selected issue(s) (Feature or Bug): 
+## Selected issue(s) (Feature or Bug)
 describe the selected feature(s) and/or bug(s) and the main group member who is responsible for each one (or state if there is joint responsibility)
 
-## Implementation: 
+## Implementation
 describe how you implemented the feature or fixed the bug
 
-## Test: 
+## Testing
 Describe how you tested the feature/bug. (Include test protocol and / or screen shots)
 
-## Team Work Log:
-Describes a log book of all work that team members performed on this project, including times and tasks performed.
+## Team Work Log
+A log book that tracks our work times and tasks performed of all work that team members.
 ### Austin
 
 ### Kiana
