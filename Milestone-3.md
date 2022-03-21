@@ -1,7 +1,9 @@
-## Introduction:
-description of chosen project
+## Introduction
+For Milestone 3, we choose to continue working on Freeplane, the Open-Source Project that allows for easy mind-mapping and tracking of work and information for personal or business use. 
 
-## Selected issue(s) (Feature or Bug)
+## Selected Issues
+### Feature
+### Bugs
 describe the selected feature(s) and/or bug(s) and the main group member who is responsible for each one (or state if there is joint responsibility)
 
 ## Implementation
