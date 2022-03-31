@@ -15,8 +15,10 @@ Describe how you tested the feature/bug. (Include test protocol and / or screen 
 ## Team Work Log
 A log book that tracks our work times and tasks performed of all work that team members.
 ### Austin
+- 1 Hour: Looking into the current issues that the Freeplane repository has. Looking into individual issues and determining if it best to implement a new feature or fix a bug. 
 
 ### Kiana
 - 30 mins: Initial Setup of Milestone 3, including adding issues and setting up the Wiki page for what Features we will be implementing and/or Bugs to be fixed. 
+- 1 Hour: Investigating the Freeplane Open Source Project and viewing the bugs and seeing if there is a good bug fix. 
 
 ### Ama
