@@ -1,7 +1,7 @@
 ## Introduction
-For Milestone 3, we choose to continue working on Freeplane, the Open-Source Project that allows for easy mind-mapping and tracking of work and information for personal or business use. Freeplane is used as an organizer.
+For Milestone 3, we choose to continue working on Freeplane. Freeplane is an Open-Source Project that allows for easy mind-mapping and tracking of work and information. Freeplane manages a person's knowledge for personal or business use. The Freeplane software increases productivity. Freeplane is written in the Java programming language and is able to run on Windows, Linux, and MacOS. The Freeplane also includes build files that are helpful when programming in the Freeplane repository and using an IDE. 
 
-We decided to continue using our current project because of how familiar we are to the repository. After adding Continuous Integration and refactoring code in Milestone 1 and 2, we became more familiar with how the system runs, as well as already have it setup the system in the IDE IntelliJ.   
+We decided to continue using our current project because of how familiar we are with the repository. After adding Continuous Integration and Refactoring code in Milestone 1 and 2, we became more familiar with how the system runs, as well as already have it set up the system in the IDE IntelliJ. After refactoring the code in Milestone 2 and adding the tests files, this will help in Milestone 3 when determining if we add new features or fix bugs.
 
 ## Selected Issues
 ### Feature
@@ -9,8 +9,8 @@ We decided to continue using our current project because of how familiar we are 
 describe the selected feature(s) and/or bug(s) and the main group member who is responsible for each one (or state if there is joint responsibility)
 
 ## Implementation
-describe how you implemented the feature or fixed the bug
-The Freeplane Open-Source project is 
+describe how you implemented the feature or fixed the bug  
+The Freeplane Open-Source project is quite popular and therefore has a high turnover rate of issues opened in the Github repository. We looked into the most recent issues and determined if the bugs or new feature requests interested us. We also looked into the older version of the issue trackers that Freeplane previously used, however, the most recent bugs and feature requests were more relevant and could be reproduced. 
 
 ## Testing
 Describe how you tested the feature/bug. (Include test protocol and / or screen shots)
