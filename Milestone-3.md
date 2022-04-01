@@ -1,5 +1,7 @@
 ## Introduction
-For Milestone 3, we choose to continue working on Freeplane, the Open-Source Project that allows for easy mind-mapping and tracking of work and information for personal or business use. 
+For Milestone 3, we choose to continue working on Freeplane, the Open-Source Project that allows for easy mind-mapping and tracking of work and information for personal or business use. Freeplane is used as an organizer.
+
+We decided to continue using our current project because of how familiar we are to the repository. After adding Continuous Integration and  
 
 ## Selected Issues
 ### Feature
@@ -8,6 +10,7 @@ describe the selected feature(s) and/or bug(s) and the main group member who is 
 
 ## Implementation
 describe how you implemented the feature or fixed the bug
+The Freeplane Open-Source project is 
 
 ## Testing
 Describe how you tested the feature/bug. (Include test protocol and / or screen shots)
