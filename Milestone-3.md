@@ -27,4 +27,5 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 1 Hour: Working on additions to the Wiki page, as well as setup and downloaded Freeplane the tool (not the code) and began looking into the performance bugs and new features. Deciding which implementations are best and most straightforward. 
 
 ### Ama
--30 mins: Cloning and setting up Freeplane repository in IntelliJ for testing
+- 30 mins: Cloning and setting up Freeplane repository in IntelliJ for testing
+- 1 Hour: Looking for and bug that Freeplane has. Assessing whether bugs found are good bugs to be fixed.
