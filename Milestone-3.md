@@ -5,12 +5,18 @@ We decided to continue using our current project because of how familiar we are 
 
 ## Selected Issues
 ### Feature
+While looking over Freeplane's application for potential features or bugs Austin noticed it was only possible to change the colours within  the map area, and not the entire application. Austin then decided to implement a very basic and crude version of a light/dark theme toggle for the main application. 
+
 ### Bugs
 describe the selected feature(s) and/or bug(s) and the main group member who is responsible for each one (or state if there is joint responsibility)
 
 ## Implementation
 describe how you implemented the feature or fixed the bug  
-The Freeplane Open-Source project is quite popular and therefore has a high turnover rate of issues opened in the Github repository. We looked into the most recent issues and determined if the bugs or new feature requests interested us. We also looked into the older version of the issue trackers that Freeplane previously used, however, the most recent bugs and feature requests were more relevant and could be reproduced. 
+The Freeplane Open-Source project is quite popular and therefore has a high turnover rate of issues opened in the Github repository. We looked into the most recent issues and determined if the bugs or new feature requests interested us. We also looked into the older version of the issue trackers that Freeplane previously used, however, the most recent bugs and feature requests were more relevant and could be reproduced.
+
+Austin implemented the crude light/dark theme toggle by first analyzing how the toggle full screen action worked, and used this as the basis for his implementation. The main logic behind Austin's `ToggleDarkBackgroundAction` class is first checking if the current `viewController` already has a black background. If the background is already black, change it to white; else, change it to black. In addition to the action class Austin needed to add two methods and a Boolean variable to the `FrameController` class. The Boolean variable was `backgroundToggledBlack` which stored true or false depending on if the current background was black or not. Next, the two methods Austin added were, `isBackgroundBlack` which returned the value in `backgroundToggledBlack` and 'toggleBackground` which changed the background colour based on the parameter passed and updated `backgroundToggledBlack`.
+
+Austin then wanted to add his toggle functionality to the existing dropdown menus in Freeplane, but this turned out to be a real challenge. As there was little documentation on how to due so and following similar examples in Freeplane's solved issue tracker caused more errors and problems. The only indication at a solution was a comment by the initial developers on an issue tracker post which recommend such menu additions be done through additional scripts. However, when Austin looked at Freeplane's website for scripting documentation it was very limited and recommend the use of either Groovy or Javascript, which he had very little experience in. Therefore, for the time being Austin has decided to hold off on implementing his toggle functionality into Freeplane's menu.
 
 ## Testing
 Describe how you tested the feature/bug. (Include test protocol and / or screen shots)
@@ -20,6 +26,9 @@ A log book that tracks our work times and tasks performed of all work that team 
 ### Austin
 - 1 Hour: Looking into the current issues that the Freeplane repository has. Looking into individual issues and determining if it best to implement a new feature or fix a bug. 
 - 30 mins: Working on setting up IntelliJ for the Freeplane repository and ensuring the tests run. 
+- 1 Hours: Added an Event Action to toggle the applications colour from the default grey to black and then back to white.
+- 2 Hours: Trying to add the Event Action to Freeplane's menu bar for testing, but due to lack of documentation this is becoming increasingly hard.
+- 30 mins: Adding his information to the wiki.
 
 ### Kiana
 - 30 mins: Initial Setup of Milestone 3, including adding issues and setting up the Wiki page for what Features we will be implementing and/or Bugs to be fixed. 
