@@ -5,7 +5,7 @@ We decided to continue using our current project because of how familiar we are 
 
 ## Selected Issues
 ### Feature
-While looking over Freeplane's application for potential features or bugs Austin noticed it was only possible to change the colours within  the map area, and not the entire application. Austin then decided to implement a very basic and crude version of a light/dark theme toggle for the main application. 
+While looking over the Freeplane application for potential features or bugs Austin noticed  you could change the colours within the map area, but didn't initially spot a way to change the colours of the application itself. Austin decided it would be a great feature to have a light/dark theme for the Freeplane application. Shortly after making this decision Austin discovered that you could change the colours of the Freeplane application. On Mac, they were located under the 'Launcher->Preferences->Look and feel' section. Instead of abandoning his initial idea completely, Austin decided it would be great to have a toggle functionality. So, Austin's new feature would be one where a user clicks a menu button to change between the `Default` and 'Flat Dracula' themes.
 
 ### Bugs
 describe the selected feature(s) and/or bug(s) and the main group member who is responsible for each one (or state if there is joint responsibility)
@@ -26,9 +26,11 @@ A log book that tracks our work times and tasks performed of all work that team 
 ### Austin
 - 1 Hour: Looking into the current issues that the Freeplane repository has. Looking into individual issues and determining if it best to implement a new feature or fix a bug. 
 - 30 mins: Working on setting up IntelliJ for the Freeplane repository and ensuring the tests run. 
-- 1 Hours: Added an Event Action to toggle the applications colour from the default grey to black and then back to white.
+- 1 Hour: Added an Event Action to toggle the applications colour from the default grey to black and then back to white.
 - 2 Hours: Trying to add the Event Action to Freeplane's menu bar for testing, but due to lack of documentation this is becoming increasingly hard.
 - 30 mins: Adding his information to the wiki.
+- 1 Hour: Adjusting his initial idea
+- 30 mins: Creating a test for the code he implemented
 
 ### Kiana
 - 30 mins: Initial Setup of Milestone 3, including adding issues and setting up the Wiki page for what Features we will be implementing and/or Bugs to be fixed. 
