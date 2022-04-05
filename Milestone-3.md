@@ -63,13 +63,13 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 30 mins: Adding his information to the wiki.
 - 1 Hour: Adjusting his initial idea
 - 30 mins: Creating a test for the code he implemented
+- 1 Hour: Adding and updating the information to his implementation of the toggle light/dark theme
 
 ### Kiana
 - 30 mins: Initial Setup of Milestone 3, including adding issues and setting up the Wiki page for what Features we will be implementing and/or Bugs to be fixed. 
 - 1 Hour: Investigating the Freeplane Open Source Project and viewing the bugs and seeing if there is a good bug fix. 
 - 1 Hour: Working on additions to the Wiki page, as well as setup and downloaded Freeplane the tool (not the code) and began looking into the performance bugs and new features. Deciding which implementations are best and most straightforward. 
 - 1 Hour: Investigating a bug about adding children nodes to a basic Mind Map and having notes erased when deleting the empty child node. proved to be a difficult bug to reproduce and decided against fixing this bug.
-- 1 Hour: Adding and updating the information to his implementation of the toggle light/dark theme
 
 ### Ama
 - 30 mins: Cloning and setting up Freeplane repository in IntelliJ for testing
