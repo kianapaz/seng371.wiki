@@ -26,6 +26,33 @@ Austin then wanted to add his toggle functionality to the existing dropdown menu
 ## Testing
 **Describe how you tested the feature/bug. (Include test protocol and / or screen shots)**
 
+Because Austin was unable to properly implement his `ToggleDarkBackgroundAction` into the Freeplane menus his unit test was only able to test the code in an isolate environment. This meant his unit test only tested the functional logic of the `toggleBackground` method in the `FrameController` class. Austin wanted to test the full functionality of his implementation, but ran into a `NullPointerException` when attempting to run the `setLookAndFeel` method that the Freeplane developers created. Upon further investigation Austin determined this to be because no `ResourceController` had been initialized. The only place Austin found where the `ResourceController` is created when in the class where the Freeplane application is started. While looking into both JUnit and Mockito testing frame works he was unable to find a way to initialize the application for testing. Therefore, Austin created the following methods and variable in `FrameController` for testing:
+```java
+
+private static String currentLookandFeel = "default";
+
+public static String getCurrentLookandFeel(){
+		return currentLookandFeel;
+	}
+
+public static void setLookAndFeel(final String lookAndFeel){
+			currentLookandFeel = lookAndFeel;
+	}
+```
+The `getCurrentLookAndFeel` was needed to get the current look and feel for the JUnit `assertEquals` method. The `setLookAndFeel` method contains the code Austin initially had in the original `setLookAndFeel` before running into the exceptions. The idea was just to track if the original `setLookAndFeel` had entered either of the conditions which set the theme to `Default` or `Flat Dracula`. Here is what the full testing function looked like:
+```java
+    @Test
+    public void ToggleDarkTest() throws Exception{
+        final FrameController frame = mock(FrameController.class);
+        assertEquals(frame.getCurrentLookandFeel(), "default");
+        frame.toggleBackground("com.bulenkov.darcula.DarculaLaf");
+        assertEquals(frame.getCurrentLookandFeel(), "com.bulenkov.darcula.DarculaLaf");
+        frame.toggleBackground("default");
+        assertEquals(frame.getCurrentLookandFeel(), "default");
+    }
+```
+
+
 ## Team Work Log
 A log book that tracks our work times and tasks performed of all work that team members.
 ### Austin
@@ -42,6 +69,7 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 1 Hour: Investigating the Freeplane Open Source Project and viewing the bugs and seeing if there is a good bug fix. 
 - 1 Hour: Working on additions to the Wiki page, as well as setup and downloaded Freeplane the tool (not the code) and began looking into the performance bugs and new features. Deciding which implementations are best and most straightforward. 
 - 1 Hour: Investigating a bug about adding children nodes to a basic Mind Map and having notes erased when deleting the empty child node. proved to be a difficult bug to reproduce and decided against fixing this bug.
+- 1 Hour: Adding and updating the information to his implementation of the toggle light/dark theme
 
 ### Ama
 - 30 mins: Cloning and setting up Freeplane repository in IntelliJ for testing
