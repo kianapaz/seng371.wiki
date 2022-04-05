@@ -8,10 +8,10 @@ We decided to continue using our current project because of how familiar we are 
 While looking over the Freeplane application for potential features or bugs Austin noticed  you could change the colours within the map area, but didn't initially spot a way to change the colours of the application itself. Austin decided it would be a great feature to have a light/dark theme for the Freeplane application. Shortly after making this decision Austin discovered that you could change the colours of the Freeplane application. On Mac, they were located under the `Launcher->Preferences->Look and feel` section. Instead of abandoning his initial idea completely, Austin decided it would be great to have a toggle functionality. So, Austin's new feature would be one where a user clicks a menu button to change between the `Default` and `Flat Dracula` themes.
 
 ### Bugs
-describe the selected feature(s) and/or bug(s) and the main group member who is responsible for each one (or state if there is joint responsibility)
+**describe the selected feature(s) and/or bug(s) and the main group member who is responsible for each one (or state if there is joint responsibility)**
 
 ## Implementation
-describe how you implemented the feature or fixed the bug  
+**describe how you implemented the feature or fixed the bug  **
 The Freeplane Open-Source project is quite popular and therefore has a high turnover rate of issues opened in the Github repository. We looked into the most recent issues and determined if the bugs or new feature requests interested us. We also looked into the older version of the issue trackers that Freeplane previously used, however, the most recent bugs and feature requests were more relevant and could be reproduced.
 
 Austin implemented the crude light/dark theme toggle by first analyzing how the toggle full screen action worked, and used this as the basis for his implementation. The main logic behind Austin's `ToggleDarkBackgroundAction` class is first checking if the current `viewController` already has a black background. If the background is already black, change it to white; else, change it to black. In addition to the action class Austin needed to add two methods and a Boolean variable to the `FrameController` class. The Boolean variable was `backgroundToggledBlack` which stored true or false depending on if the current background was black or not. Next, the two methods Austin added were, `isBackgroundBlack` which returned the value in `backgroundToggledBlack` and 'toggleBackground` which changed the background colour based on the parameter passed and updated `backgroundToggledBlack`.
@@ -19,7 +19,7 @@ Austin implemented the crude light/dark theme toggle by first analyzing how the 
 Austin then wanted to add his toggle functionality to the existing dropdown menus in Freeplane, but this turned out to be a real challenge. As there was little documentation on how to due so and following similar examples in Freeplane's solved issue tracker caused more errors and problems. The only indication at a solution was a comment by the initial developers on an issue tracker post which recommend such menu additions be done through additional scripts. However, when Austin looked at Freeplane's website for scripting documentation it was very limited and recommend the use of either Groovy or Javascript, which he had very little experience in. Therefore, for the time being Austin has decided to hold off on implementing his toggle functionality into Freeplane's menu.
 
 ## Testing
-Describe how you tested the feature/bug. (Include test protocol and / or screen shots)
+**Describe how you tested the feature/bug. (Include test protocol and / or screen shots)**
 
 ## Team Work Log
 A log book that tracks our work times and tasks performed of all work that team members.
