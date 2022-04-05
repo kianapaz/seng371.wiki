@@ -11,7 +11,7 @@ While looking over the Freeplane application for potential features or bugs Aust
 **describe the selected feature(s) and/or bug(s) and the main group member who is responsible for each one (or state if there is joint responsibility)**
 
 ## Implementation
-**describe how you implemented the feature or fixed the bug  **
+**describe how you implemented the feature or fixed the bug**
 The Freeplane Open-Source project is quite popular and therefore has a high turnover rate of issues opened in the Github repository. We looked into the most recent issues and determined if the bugs or new feature requests interested us. We also looked into the older version of the issue trackers that Freeplane previously used, however, the most recent bugs and feature requests were more relevant and could be reproduced.
 
 Austin implemented the crude light/dark theme toggle by first analyzing how the toggle full screen action worked, and used this as the basis for his implementation. The main logic behind Austin's `ToggleDarkBackgroundAction` class is first checking if the current `viewController` already has a black background. If the background is already black, change it to white; else, change it to black. In addition to the action class Austin needed to add two methods and a Boolean variable to the `FrameController` class. The Boolean variable was `backgroundToggledBlack` which stored true or false depending on if the current background was black or not. Next, the two methods Austin added were, `isBackgroundBlack` which returned the value in `backgroundToggledBlack` and 'toggleBackground` which changed the background colour based on the parameter passed and updated `backgroundToggledBlack`.
