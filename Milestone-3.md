@@ -1,7 +1,7 @@
 ## Introduction
 For Milestone 3, we choose to continue working on Freeplane. Freeplane is an Open-Source Project that allows for easy mind-mapping and tracking of work and information. Freeplane manages a person's knowledge for personal or business use. The Freeplane software increases productivity. Freeplane is written in the Java programming language and is able to run on Windows, Linux, and MacOS. The Freeplane also includes build files that are helpful when programming in the Freeplane repository and using an IDE. 
 
-We decided to continue using our current project because of how familiar we are with the repository. After adding Continuous Integration and Refactoring code in Milestone 1 and 2, we became more familiar with how the system runs, as well as already have it set up the system in the IDE IntelliJ. After refactoring the code in Milestone 2 and adding the tests files, this will help in Milestone 3 when determining if we add new features or fix bugs.
+We decided to continue using our current project because of how familiar we are with the repository. After adding Continuous Integration and Refactoring code in Milestone 1 and 2, we became more familiar with how the system runs, as well as already have it set up the system in the IDE IntelliJ. After refactoring the code in Milestone 2 and adding the tests files, this will help in Milestone 3 when determining if we add new features or fix bugs. We also downloaded the Freeplane tool to find more performance bugs and new features that can be implemented.
 
 ## Selected Issues
 ### Feature
@@ -39,3 +39,4 @@ A log book that tracks our work times and tasks performed of all work that team 
 ### Ama
 - 30 mins: Cloning and setting up Freeplane repository in IntelliJ for testing
 - 1 Hour: Looking for and bug that Freeplane has. Assessing whether bugs found are good bugs to be fixed.
+- 1 hour: Downloaded the Freeplane application in order to look for potential features to add, and find new performance bugs. Run into malware issues when downloading the tool. Updating wiki page.
