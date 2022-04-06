@@ -5,7 +5,7 @@ We decided to continue using our current project because of how familiar we are 
 
 ## Selected Issues
 ### Feature
-While looking over the Freeplane application for potential features or bugs Austin noticed  you could change the colours within the map area, but didn't initially spot a way to change the colours of the application itself. Austin decided it would be a great feature to have a light/dark theme for the Freeplane application. Shortly after making this decision Austin discovered that you could change the colours of the Freeplane application. On Mac, they were located under the `Launcher->Preferences->Look and feel` section. Instead of abandoning his initial idea completely, Austin decided it would be great to have a toggle functionality. So, Austin's new feature would be one where a user clicks a menu button to change between the `Default` and `Flat Dracula` themes.
+While searching the Freeplane application for potential features or bugs Austin noticed  you could change the colours within the map area, but didn't initially spot a way to change the colours of the application itself. Austin thought a great feature to have would be a light/dark theme for the application. Shortly after making this decision Austin discovered that you could in fact change the colours of the application, they were just hidden. On Mac, they were located under the `Launcher -> Preferences -> Look and feel` section. Instead of abandoning his initial idea completely, Austin decided it would be great to have a toggle functionality. Therefore, Austin's new feature would be one where a user clicks a menu button to change between the `Default` and `Flat Dracula` themes.
 
 ### Bugs
 **describe the selected feature(s) and/or bug(s) and the main group member who is responsible for each one (or state if there is joint responsibility)**
@@ -14,19 +14,21 @@ While looking over the Freeplane application for potential features or bugs Aust
 **describe how you implemented the feature or fixed the bug**
 The Freeplane Open-Source project is quite popular and therefore has a high turnover rate of issues opened in the Github repository. We looked into the most recent issues and determined if the bugs or new feature requests interested us. We also looked into the older version of the issue trackers that Freeplane previously used, however, the most recent bugs and feature requests were more relevant and could be reproduced.
 
-Austin implemented his light/dark theme toggle by first analyzing how the toggle full screen action worked, and used this as the basis for his implementation. The main logic behind Austin's `ToggleDarkBackgroundAction` class is first checking if the `FrameController` already has the `Flat Dracula` theme applied. If the theme is `Flat Dracula`, change the theme to `Default`; else, change theme to `Flat Dracula`. Getting the main logic working required the addition of one variable and one method to the `FrameController` class. Austin added a Boolean variable, `backgroundToggledBlack`, which stores whether the `Flat Dracula` theme is applied. The method, `toggleBackground`, Austin implemented takes a `final String` as a parameter then sets the `backgroundToggledBlack` variable before finally calling the `setLookAndFeel` method, which was already implemented by the developers. Here is what the method looks like:
+Austin implemented his light/dark theme toggle by first analyzing how the toggle full screen action worked, and used this as the basis for his implementation. The main logic behind Austin's `ToggleDarkBackgroundAction` class is first checking if the `FrameController` already has the `Flat Dracula` theme applied. If the theme is `Flat Dracula`, change the theme to `Default`; else, change theme to `Flat Dracula`. Getting the main logic working required the addition of one variable and one method to the `FrameController` class. Austin added a Boolean variable, `backgroundToggledBlack`, which stores whether the `Flat Dracula` theme is applied or not. The method Austin implemented, `toggleBackground`, takes a `final String newLook` as a parameter. The passed string is used to set the `backgroundToggledBlack` variable before finally calling the `setLookAndFeel` method (which was already implemented by the developers) passing the `newLook` string. 
+
+Here is what Austin's method looks like:
 ```java
 public static void toggleBackground(final String newLook){
 		backgroundToggledBlack = newLook.equals(DARCULA_LAF_CLASS_NAME);
 		setLookAndFeel(newLook, true);
 	}
 ```
-Austin then wanted to add his toggle functionality to the existing dropdown menus in Freeplane, but this turned out to be a real challenge. There was little documentation on how to due so and following similar examples in Freeplane's solved issue tracker caused more errors and problems. The only indication at a solution was a comment by the initial developers on an issue tracker post which recommend such menu additions be done through additional scripts. However, when Austin looked at Freeplane's website for scripting documentation it was very limited and recommend the use of either Groovy or Javascript, which he had very little experience in. Therefore, for the time being Austin has decided to hold off on implementing his toggle functionality into Freeplane's menu.
+Austin wanted to add his toggle action to the existing dropdown menus in Freeplane, but this turned out to be a real challenge. There was little documentation on how to due so and following similar examples in Freeplane's solved issue tracker caused more errors and problems. The only indication at a solution was a comment by the initial developers on an issue tracker post, which recommend such menu additions be done through additional scripts. However, when Austin looked at Freeplane's website for scripting documentation it was very limited and recommend the use of either Groovy or Javascript, which he had very little experience in. Therefore, for the time being Austin has decided to hold off on implementing his toggle action into Freeplane's menu.
 
 ## Testing
 **Describe how you tested the feature/bug. (Include test protocol and / or screen shots)**
 
-Because Austin was unable to properly implement his `ToggleDarkBackgroundAction` into the Freeplane menus his unit test was only able to test the code in an isolate environment. This meant his unit test only tested the functional logic of the `toggleBackground` method in the `FrameController` class. Austin wanted to test the full functionality of his implementation, but ran into a `NullPointerException` when attempting to run the `setLookAndFeel` method that the Freeplane developers created. Upon further investigation Austin determined this to be because no `ResourceController` had been initialized. The only place Austin found where the `ResourceController` is created when in the class where the Freeplane application is started. While looking into both JUnit and Mockito testing frame works he was unable to find a way to initialize the application for testing. Therefore, Austin created the following methods and variable in `FrameController` for testing:
+Because Austin was unable to properly implement his `ToggleDarkBackgroundAction` into the Freeplane menus his unit test was only able to test the code in an isolate environment. This meant his unit test only tested the functional logic of the `toggleBackground` method in the `FrameController` class. Austin wanted to test the full functionality of his implementation, but ran into a `NullPointerException` when attempting to run the `setLookAndFeel` method. Upon further investigation Austin determined this to be because no `ResourceController` had been initialized. The only place Austin found where the `ResourceController` is created was in the class where the application is started. While looking into both JUnit and Mockito testing frameworks he was unable to find a way to initialize the application for testing. Therefore, Austin created the following methods and variable in `FrameController` for testing purposes:
 ```java
 
 private static String currentLookandFeel = "default";
@@ -39,9 +41,11 @@ public static void setLookAndFeel(final String lookAndFeel){
 			currentLookandFeel = lookAndFeel;
 	}
 ```
-The `getCurrentLookAndFeel` was needed to get the current look and feel for the JUnit `assertEquals` method. The `setLookAndFeel` method contains the code Austin initially had in the original `setLookAndFeel` before running into the exceptions. The idea was just to track if the original `setLookAndFeel` had entered either of the conditions which set the theme to `Default` or `Flat Dracula`. Here is what the full testing function looked like:
+The `getCurrentLookAndFeel` was needed to get the current look and feel for the JUnit `assertEquals` method. The `setLookAndFeel` method contains the code Austin initially had in the original `setLookAndFeel` before running into the exceptions. The idea was just to track if the original `setLookAndFeel` had entered either of the conditions which set the theme to `Default` or `Flat Dracula`. 
+
+Here is what the full testing function looked like:
 ```java
-    @Test
+@Test
     public void ToggleDarkTest() throws Exception{
         final FrameController frame = mock(FrameController.class);
         assertEquals(frame.getCurrentLookandFeel(), "default");
@@ -64,6 +68,7 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 1 Hour: Adjusting his initial idea
 - 30 mins: Creating a test for the code he implemented
 - 1 Hour: Adding and updating the information to his implementation of the toggle light/dark theme
+- 30 mins: Final revisions to his Wiki information
 
 ### Kiana
 - 30 mins: Initial Setup of Milestone 3, including adding issues and setting up the Wiki page for what Features we will be implementing and/or Bugs to be fixed. 
