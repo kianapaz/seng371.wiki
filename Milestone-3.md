@@ -8,6 +8,9 @@ We decided to continue using our current project because of how familiar we are 
 ### Dark background feature
 While searching the Freeplane application for potential features or bugs Austin noticed  you could change the colours within the map area, but didn't initially spot a way to change the colours of the application itself. Austin thought a great feature to have would be a light/dark theme for the application. Shortly after making this decision Austin discovered that you could in fact change the colours of the application, they were just hidden. On Mac, they were located under the `Launcher -> Preferences -> Look and feel` section. Instead of abandoning his initial idea completely, Austin decided it would be great to have a toggle functionality. Therefore, Austin's new feature would be one where a user clicks a menu button to change between the `Default` and `Flat Dracula` themes.
 
+### Fit to page size shortcut
+While investigating for features on the Freeplane application, Ama noticed that the tool did not have a "fit to page size" or "zoom to fit page" shortcut. When viewing large mind maps, the "zoom to fit page" feature enables the user to adjust the view of the mind map to fit the screen. Additionally, when a user zooms into a particular part of the map, they can zoom out quickly using this feature. From the application menu "View" a user can navigate to this feature however, adding this shortcut would decrease the number of clicks and make this feature more accessible. Other zoom features such as the "zoom in" and "zoom out" features have shortcuts so it would make sense to add one for "zoom to fit page".
+
 ### Bugs
 **describe the selected feature(s) and/or bug(s) and the main group member who is responsible for each one (or state if there is joint responsibility)**
 
@@ -81,3 +84,4 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 30 mins: Cloning and setting up Freeplane repository in IntelliJ for testing
 - 1 Hour: Looking for and bug that Freeplane has. Assessing whether bugs found are good bugs to be fixed.
 - 1 hour: Downloaded the Freeplane application in order to look for potential features to add, and find new performance bugs. Run into malware issues when opening the downloaded the tool. Fixed by editing privacy settings on Mac. Updating wiki page.
+-1 hour: Investigating Freeplane application for new features or bugs to implement. Found a potential feature, "zoom to fit page" shortcut. Adding information about new feature to wiki page. 
