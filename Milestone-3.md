@@ -5,6 +5,7 @@ We decided to continue using our current project because of how familiar we are 
 
 ## Selected Issues
 ### Feature
+### Dark background feature
 While searching the Freeplane application for potential features or bugs Austin noticed  you could change the colours within the map area, but didn't initially spot a way to change the colours of the application itself. Austin thought a great feature to have would be a light/dark theme for the application. Shortly after making this decision Austin discovered that you could in fact change the colours of the application, they were just hidden. On Mac, they were located under the `Launcher -> Preferences -> Look and feel` section. Instead of abandoning his initial idea completely, Austin decided it would be great to have a toggle functionality. Therefore, Austin's new feature would be one where a user clicks a menu button to change between the `Default` and `Flat Dracula` themes.
 
 ### Bugs
