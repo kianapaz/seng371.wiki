@@ -84,4 +84,4 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 30 mins: Cloning and setting up Freeplane repository in IntelliJ for testing
 - 1 Hour: Looking for and bug that Freeplane has. Assessing whether bugs found are good bugs to be fixed.
 - 1 hour: Downloaded the Freeplane application in order to look for potential features to add, and find new performance bugs. Run into malware issues when opening the downloaded the tool. Fixed by editing privacy settings on Mac. Updating wiki page.
--1 hour: Investigating Freeplane application for new features or bugs to implement. Found a potential feature, "zoom to fit page" shortcut. Adding information about new feature to wiki page. 
+- 1 hour: Investigating Freeplane application for new features or bugs to implement. Found a potential feature, "zoom to fit page" shortcut. Adding information about new feature to wiki page. 
