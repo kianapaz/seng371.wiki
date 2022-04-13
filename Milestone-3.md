@@ -12,10 +12,9 @@ While searching the Freeplane application for potential features or bugs Austin 
 While investigating for features on the Freeplane application, Ama noticed that the tool did not have a "fit to page size" or "zoom to fit page" shortcut. When viewing large mind maps, the "zoom to fit page" feature enables the user to adjust the view of the mind map to fit the screen. Additionally, when a user zooms into a particular part of the map, they can zoom out quickly using this feature. From the application menu "View" a user can navigate to this feature however, adding this shortcut would decrease the number of clicks and make this feature more accessible. Other zoom features such as the "zoom in" and "zoom out" features have shortcuts so it would make sense to add one for "zoom to fit page".
 
 ### Bugs
-**describe the selected feature(s) and/or bug(s) and the main group member who is responsible for each one (or state if there is joint responsibility)**
+After looking into many features and bugs, Kiana found the bug to minimize a root's children nodes to only display the root node. This bug was found in the Freeplane Github issues section: Unable to minimize root node #304. 
 
 ## Implementation
-**describe how you implemented the feature or fixed the bug**
 The Freeplane Open-Source project is quite popular and therefore has a high turnover rate of issues opened in the Github repository. We looked into the most recent issues and determined if the bugs or new feature requests interested us. We also looked into the older version of the issue trackers that Freeplane previously used, however, the most recent bugs and feature requests were more relevant and could be reproduced.
 
 Austin implemented his light/dark theme toggle by first analyzing how the toggle full screen action worked, and used this as the basis for his implementation. The main logic behind Austin's `ToggleDarkBackgroundAction` class is first checking if the `FrameController` already has the `Flat Dracula` theme applied. If the theme is `Flat Dracula`, change the theme to `Default`; else, change theme to `Flat Dracula`. Getting the main logic working required the addition of one variable and one method to the `FrameController` class. Austin added a Boolean variable, `backgroundToggledBlack`, which stores whether the `Flat Dracula` theme is applied or not. The method Austin implemented, `toggleBackground`, takes a `final String newLook` as a parameter. The passed string is used to set the `backgroundToggledBlack` variable before finally calling the `setLookAndFeel` method (which was already implemented by the developers) passing the `newLook` string. 
@@ -79,6 +78,7 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 1 Hour: Investigating the Freeplane Open Source Project and viewing the bugs and seeing if there is a good bug fix. 
 - 1 Hour: Working on additions to the Wiki page, as well as setup and downloaded Freeplane the tool (not the code) and began looking into the performance bugs and new features. Deciding which implementations are best and most straightforward. 
 - 1 Hour: Investigating a bug about adding children nodes to a basic Mind Map and having notes erased when deleting the empty child node. proved to be a difficult bug to reproduce and decided against fixing this bug.
+- 1 Hour: Looking into new features and their implementations. This was proving to be too tedious and the Freeplane repository isn't very organized. I finally found a bug that was easy to reproduce and so I'm beginning on fixing this bug.
 
 ### Ama
 - 30 mins: Cloning and setting up Freeplane repository in IntelliJ for testing
