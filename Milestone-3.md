@@ -15,7 +15,7 @@ While investigating for features on the Freeplane application, Ama noticed that 
 After looking into many features and bugs, Kiana found the bug to minimize a root's children nodes to only display the root node. This bug was found in the Freeplane Github issues section: Unable to minimize root node #304. 
 
 ## Implementation
-## Toggle Dark feature
+### Toggle Dark feature
 The Freeplane Open-Source project is quite popular and therefore has a high turnover rate of issues opened in the Github repository. We looked into the most recent issues and determined if the bugs or new feature requests interested us. We also looked into the older version of the issue trackers that Freeplane previously used, however, the most recent bugs and feature requests were more relevant and could be reproduced.
 
 Austin implemented his light/dark theme toggle by first analyzing how the toggle full screen action worked, and used this as the basis for his implementation. The main logic behind Austin's `ToggleDarkBackgroundAction` class is first checking if the `FrameController` already has the `Flat Dracula` theme applied. If the theme is `Flat Dracula`, change the theme to `Default`; else, change theme to `Flat Dracula`. Getting the main logic working required the addition of one variable and one method to the `FrameController` class. Austin added a Boolean variable, `backgroundToggledBlack`, which stores whether the `Flat Dracula` theme is applied or not. The method Austin implemented, `toggleBackground`, takes a `final String newLook` as a parameter. The passed string is used to set the `backgroundToggledBlack` variable before finally calling the `setLookAndFeel` method (which was already implemented by the developers) passing the `newLook` string. 
@@ -29,8 +29,8 @@ public static void toggleBackground(final String newLook){
 ```
 Austin wanted to add his toggle action to the existing dropdown menus in Freeplane, but this turned out to be a real challenge. There was little documentation on how to due so and following similar examples in Freeplane's solved issue tracker caused more errors and problems. The only indication at a solution was a comment by the initial developers on an issue tracker post, which recommend such menu additions be done through additional scripts. However, when Austin looked at Freeplane's website for scripting documentation it was very limited and recommend the use of either Groovy or Javascript, which he had very little experience in. Therefore, for the time being Austin has decided to hold off on implementing his toggle action into Freeplane's menu.
 
-## Zoom to fit page keyboard shortcut
-
+### Zoom to fit page keyboard shortcut
+While looking for a ways to implement the keyboard shortcut, Ama Found that Freeplane has the option to manually set a keyboard shortcut for the feature. This is done by holding down he "Ctrl" key and clicking on the "zoom to fit page" menu option. This brings up a dialog bow where users can select their preferred shortcut for the feature. This method however, only allows for one keystroke type eg. BACKSPACE or ESCAPE and does not allow the "SHIFT" or "COMMAND" keys. Ama released that it would be better to implement a permanent and meaningful keyboard shortcut for the feature. 
 
 ## Testing
 **Describe how you tested the feature/bug. (Include test protocol and / or screen shots)**
@@ -89,3 +89,4 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 1 Hour: Looking for and bug that Freeplane has. Assessing whether bugs found are good bugs to be fixed.
 - 1 hour: Downloaded the Freeplane application in order to look for potential features to add, and find new performance bugs. Run into malware issues when opening the downloaded the tool. Fixed by editing privacy settings on Mac. Updating wiki page.
 - 1 hour: Investigating Freeplane application for new features or bugs to implement. Found a potential feature, "zoom to fit page" shortcut. Adding information about new feature to wiki page. 
+- 2 hour: Researching ways to implement the keyboard shortcut. Kiana and I run into issues running Freeplane on IntelliJ and are attempting to resolve them. Adding more information on the feature to the wiki.
