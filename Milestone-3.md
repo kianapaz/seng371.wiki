@@ -15,7 +15,7 @@ While investigating for features on the Freeplane application, Ama noticed that 
 While looking into the Github Issues for the Freeplane project, Kiana discovered an open issue about changing the graph and enlarging the children nodes and increasing the child spacing. The feature requested was to make the mind maps clearer to see and add automatic proper spacing between all the children nodes. This would be a change with the graph as well as the calculated node sizes for the text or emojis in the node. This feature would be a good addition because it properly spaces the map for the user, it is clearer to see and will automatically space the nodes at a better distance the more nodes added.Kiana investigated this new feature further and found the issue was not as simple as it seemed.  
 
 ### Bugs
-After looking into many features and bugs, Kiana found the bug to minimize a root's children nodes to only display the root node. This bug was found in the Freeplane Github issues section: Unable to minimize root node #304. This bug unfortunately became too large of an issue and became too much of a large fix. After quite a while spent on this bug change, Kiana chose to implement a feature instead. 
+After looking into many features and bugs, Kiana found the bug to minimize a root's children nodes to only display the root node. This bug was found in the Freeplane Github issues section: Unable to minimize root node #304. This bug unfortunately became too large of an issue and became too much of a large fix. After quite a while spent on this bug change, Kiana chose to implement a feature instead. We all chose to implement features due to the fact that the Freeplane project has quite a bit of legacy code with deprecated files, and so adding features is more manageable for a student to implement.
 
 ## Implementation
 ### Toggle Dark feature
@@ -102,7 +102,24 @@ public void MockitoExample() {
   final Map map = Mockito.mock(Map.class);
 }
 ```  
-This is a simple implementation to create a single class in order to test it. 
+This is a simple implementation to create a single class in order to test it. Kiana created the `NodeSizetest.java` test file that makes use of mockito to implement and create fake Maps that can then be tested. 
+```java
+            assertThat(nodeView.getMinimalDistanceBetweenChildren(), equalTo(40));
+            assertThat(nodeView.getChildDistanceContainer(), equalTo(view));
+```
+
+
+```java
+        @Test
+        public void assertRectangleDimensions() throws Exception {
+            MapScroller mapScroll = mock(MapScroller.class);
+            Rectangle rectangle = new Rectangle(0, 0, -1, -1);
+            when(mapScroll.calculateOptimalVisibleRectangle()).thenReturn(rectangle);
+            Rectangle rec = mapScroll.calculateOptimalVisibleRectangle();
+
+            assertThat(rec, equalTo(rectangle));
+        }
+```
 
 ## Team Work Log
 A log book that tracks our work times and tasks performed of all work that team members.
