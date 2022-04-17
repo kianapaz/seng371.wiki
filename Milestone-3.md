@@ -12,7 +12,7 @@ While searching the Freeplane application for potential features or bugs Austin 
 While investigating for features on the Freeplane application, Ama noticed that the tool did not have a "fit to page size" or "zoom to fit page" shortcut. When viewing large mind maps, the "zoom to fit page" feature enables the user to adjust the view of the mind map to fit the screen. Additionally, when a user zooms into a particular part of the map, they can zoom out quickly using this feature. From the application menu "View" a user can navigate to this feature however, adding this shortcut would decrease the number of clicks and make this feature more accessible. Other zoom features such as the "zoom in" and "zoom out" features have shortcuts so it would make sense to add one for "zoom to fit page".
 
 ### Bugs
-After looking into many features and bugs, Kiana found the bug to minimize a root's children nodes to only display the root node. This bug was found in the Freeplane Github issues section: Unable to minimize root node #304. 
+After looking into many features and bugs, Kiana found the bug to minimize a root's children nodes to only display the root node. This bug was found in the Freeplane Github issues section: Unable to minimize root node #304. This bug unfortunately became too large of an issue. 
 
 ## Implementation
 ### Toggle Dark feature
@@ -83,6 +83,7 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 1 Hour: Working on additions to the Wiki page, as well as setup and downloaded Freeplane the tool (not the code) and began looking into the performance bugs and new features. Deciding which implementations are best and most straightforward. 
 - 1 Hour: Investigating a bug about adding children nodes to a basic Mind Map and having notes erased when deleting the empty child node. proved to be a difficult bug to reproduce and decided against fixing this bug.
 - 1 Hour: Looking into new features and their implementations. This was proving to be too tedious and the Freeplane repository isn't very organized. I finally found a bug that was easy to reproduce and so I'm beginning on fixing this bug.
+- 3 Hour: Building the Freeplane repository, working on fixing the bug node. Ran into a nullPointer exception and activator dependency issue. Undid all my changes, re-imported IntelliJ, the repository, java and restarted personal laptop. Had some issues, decided to choose another feature instead.
 
 ### Ama
 - 30 mins: Cloning and setting up Freeplane repository in IntelliJ for testing
@@ -90,3 +91,4 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 1 hour: Downloaded the Freeplane application in order to look for potential features to add, and find new performance bugs. Run into malware issues when opening the downloaded the tool. Fixed by editing privacy settings on Mac. Updating wiki page.
 - 1 hour: Investigating Freeplane application for new features or bugs to implement. Found a potential feature, "zoom to fit page" shortcut. Adding information about new feature to wiki page. 
 - 2 hour: Researching ways to implement the keyboard shortcut. Kiana and I run into issues running Freeplane on IntelliJ and are attempting to resolve them. Adding more information on the feature to the wiki.
+- 1 hour: Looking into Freeplane running error. Building the project and running with gradle. 
