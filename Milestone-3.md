@@ -124,6 +124,8 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 1 Hour: Investigating a bug about adding children nodes to a basic Mind Map and having notes erased when deleting the empty child node. proved to be a difficult bug to reproduce and decided against fixing this bug.
 - 1 Hour: Looking into new features and their implementations. This was proving to be too tedious and the Freeplane repository isn't very organized. I finally found a bug that was easy to reproduce and so I'm beginning on fixing this bug.
 - 3 Hour: Building the Freeplane repository, working on fixing the bug node. Ran into a nullPointer exception and activator dependency issue. Undid all my changes, re-imported IntelliJ, the repository, java and restarted personal laptop. Had some issues, decided to choose another feature instead.
+- 15 mins: Debugging and feature help call with Ama.
+- 2 hour: Implementing the feature and finalizing the changes while creating the test file and looking into mockito.n Adding more info to the wiki and beginning to finalize the wiki features content. 
 
 ### Ama
 - 30 mins: Cloning and setting up Freeplane repository in IntelliJ for testing
@@ -132,3 +134,4 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 1 hour: Investigating Freeplane application for new features or bugs to implement. Found a potential feature, "zoom to fit page" shortcut. Adding information about new feature to wiki page. 
 - 2 hour: Researching ways to implement the keyboard shortcut. Kiana and I run into issues running Freeplane on IntelliJ and are attempting to resolve them. Adding more information on the feature to the wiki.
 - 1 hour: Looking into Freeplane running error. Building the project and running with gradle. 
+- 15 mins: Debugging and feature help call with Kiana.
