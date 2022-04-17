@@ -60,7 +60,6 @@ This is an example of that function:
 The additions made changes to the nodes (parent and children), the screen layout, the cloud views, and the scrolling. This allowed for the styling changes to properly take effect and look cleaner and easier as a user adds more nodes and more maps in their Mind Map. 
 
 ## Testing
-**Describe how you tested the feature/bug. (Include test protocol and / or screen shots)**
 ### Toggle Dark Background Testing
 Because Austin was unable to properly implement his `ToggleDarkBackgroundAction` into the Freeplane menus his unit test was only able to test the code in an isolate environment. This meant his unit test only tested the functional logic of the `toggleBackground` method in the `FrameController` class. Austin wanted to test the full functionality of his implementation, but ran into a `NullPointerException` when attempting to run the `setLookAndFeel` method. Upon further investigation Austin determined this to be because no `ResourceController` had been initialized. The only place Austin found where the `ResourceController` is created was in the class where the application is started. While looking into both JUnit and Mockito testing frameworks he was unable to find a way to initialize the application for testing. Therefore, Austin created the following methods and variable in `FrameController` for testing purposes:
 ```java
@@ -107,7 +106,7 @@ This is a simple implementation to create a single class in order to test it. Ki
             assertThat(nodeView.getMinimalDistanceBetweenChildren(), equalTo(40));
             assertThat(nodeView.getChildDistanceContainer(), equalTo(view));
 ```
-
+The above Java code is how the children nodes and minimal distances are tested. This allows for the system to utilize the mocked view and map and ensure the function is working properly. The testing is done in the new file `NodeSizeTest.java` file, where there are simple tests ensure the graph, the nodes and the screen look proper and include the style changes. However, there is one test the `VerticalNodeViewLayoutStrategy`, the entire file was unable to be tested because the mocked view and node did not have multiple nodes that displayed in a graph, and therefor is an ignored test. The layout was tested and ensure the style changes were working properly.
 
 ```java
         @Test
@@ -120,6 +119,7 @@ This is a simple implementation to create a single class in order to test it. Ki
             assertThat(rec, equalTo(rectangle));
         }
 ```
+Above is an example of one of the Rectangle tests. This tested the graphs proportions and ensured that the rectangle in the tested function returns the proper rectangle. Overall the testing was a bit difficult since it requires the system running, therefor Kiana had to do some research and get familiar with the java Mockito library that allows for testing. 
 
 ## Team Work Log
 A log book that tracks our work times and tasks performed of all work that team members.
@@ -143,6 +143,7 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 3 Hour: Building the Freeplane repository, working on fixing the bug node. Ran into a nullPointer exception and activator dependency issue. Undid all my changes, re-imported IntelliJ, the repository, java and restarted personal laptop. Had some issues, decided to choose another feature instead.
 - 15 mins: Debugging and feature help call with Ama.
 - 2 hour: Implementing the feature and finalizing the changes while creating the test file and looking into mockito.n Adding more info to the wiki and beginning to finalize the wiki features content. 
+- 1 hour: Adding additional tests and finalizing the wiki docs. 
 
 ### Ama
 - 30 mins: Cloning and setting up Freeplane repository in IntelliJ for testing
@@ -152,3 +153,4 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 2 hour: Researching ways to implement the keyboard shortcut. Kiana and I run into issues running Freeplane on IntelliJ and are attempting to resolve them. Adding more information on the feature to the wiki.
 - 1 hour: Looking into Freeplane running error. Building the project and running with gradle. 
 - 15 mins: Debugging and feature help call with Kiana.
+- 2 hour: Working on the zoom to fit feature, adding implementation and finding all instances.
