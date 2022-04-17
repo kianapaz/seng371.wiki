@@ -72,7 +72,7 @@ Here is what the full testing function looked like:
 
 ### Children Node Style Change Testing
 Testing the nodes is a difficult process, besides manually running the program and ensuring the visuals are functioning and the spacing looks appropriate. In order to do this, a test node had to be created, but it wasn't possible to run the entire program to test the graph spacing and node spacing. To solve this, Kiana used `Mockito`, a Java testing library that mocks the real function and can act a simple tester.  
-``` 
+```java
 @Test
 public void MockitoExample() {
   final NodeView nodeView = Mockito.mock(NodeView.class);
