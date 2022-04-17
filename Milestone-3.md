@@ -79,7 +79,8 @@ public void MockitoExample() {
   final MapView mapView = Mockito.mock(MapView.class);
   final MapController mapController = Mockito.mock(MapController);
   final Map map = Mockito.mock(Map.class);
-}```  
+}
+```  
 This is a simple implementation to create a single class in order to test it. 
 
 ## Team Work Log
