@@ -11,8 +11,11 @@ While searching the Freeplane application for potential features or bugs Austin 
 ### Fit to page size shortcut
 While investigating for features on the Freeplane application, Ama noticed that the tool did not have a "fit to page size" or "zoom to fit page" shortcut. When viewing large mind maps, the "zoom to fit page" feature enables the user to adjust the view of the mind map to fit the screen. Additionally, when a user zooms into a particular part of the map, they can zoom out quickly using this feature. From the application menu "View" a user can navigate to this feature however, adding this shortcut would decrease the number of clicks and make this feature more accessible. Other zoom features such as the "zoom in" and "zoom out" features have shortcuts so it would make sense to add one for "zoom to fit page".
 
+### Children Node Style Changes
+While looking into the Github Issues for the Freeplane project, Kiana discovered an open issue about changing the graph and enlarging the children nodes and increasing the child spacing. The feature requested was to make the mind maps clearer to see and add automatic proper spacing between all the children nodes. This would be a change with the graph as well as the calculated node sizes for the text or emojis in the node. This feature would be a good addition because it properly spaces the map for the user, it is clearer to see and will automatically space the nodes at a better distance the more nodes added.Kiana investigated this new feature further and found the issue was not as simple as it seemed.  
+
 ### Bugs
-After looking into many features and bugs, Kiana found the bug to minimize a root's children nodes to only display the root node. This bug was found in the Freeplane Github issues section: Unable to minimize root node #304. This bug unfortunately became too large of an issue. 
+After looking into many features and bugs, Kiana found the bug to minimize a root's children nodes to only display the root node. This bug was found in the Freeplane Github issues section: Unable to minimize root node #304. This bug unfortunately became too large of an issue and became too much of a large fix. After quite a while spent on this bug change, Kiana chose to implement a feature instead. 
 
 ## Implementation
 ### Toggle Dark feature
@@ -32,9 +35,12 @@ Austin wanted to add his toggle action to the existing dropdown menus in Freepla
 ### Zoom to fit page keyboard shortcut
 While looking for a ways to implement the keyboard shortcut, Ama Found that Freeplane has the option to manually set a keyboard shortcut for the feature. This is done by holding down he "Ctrl" key and clicking on the "zoom to fit page" menu option. This brings up a dialog bow where users can select their preferred shortcut for the feature. This method however, only allows for one keystroke type eg. BACKSPACE or ESCAPE and does not allow the "SHIFT" or "COMMAND" keys. Ama released that it would be better to implement a permanent and meaningful keyboard shortcut for the feature. 
 
+### Children Node Style Changes
+While working on the bug for folding all nodes and unfolding all nodes, Kiana found that the spacing and overall children nodes were hard to see and required the spacing to be changed. Kiana had found 
+
 ## Testing
 **Describe how you tested the feature/bug. (Include test protocol and / or screen shots)**
-
+### Toggle Dark Background Testing
 Because Austin was unable to properly implement his `ToggleDarkBackgroundAction` into the Freeplane menus his unit test was only able to test the code in an isolate environment. This meant his unit test only tested the functional logic of the `toggleBackground` method in the `FrameController` class. Austin wanted to test the full functionality of his implementation, but ran into a `NullPointerException` when attempting to run the `setLookAndFeel` method. Upon further investigation Austin determined this to be because no `ResourceController` had been initialized. The only place Austin found where the `ResourceController` is created was in the class where the application is started. While looking into both JUnit and Mockito testing frameworks he was unable to find a way to initialize the application for testing. Therefore, Austin created the following methods and variable in `FrameController` for testing purposes:
 ```java
 
@@ -62,7 +68,9 @@ Here is what the full testing function looked like:
         assertEquals(frame.getCurrentLookandFeel(), "default");
     }
 ```
+### Zoom to Fit Testing
 
+### Children Node Style Change Testing
 
 ## Team Work Log
 A log book that tracks our work times and tasks performed of all work that team members.
