@@ -36,7 +36,9 @@ Austin wanted to add his toggle action to the existing dropdown menus in Freepla
 While looking for a ways to implement the keyboard shortcut, Ama Found that Freeplane has the option to manually set a keyboard shortcut for the feature. This is done by holding down he "Ctrl" key and clicking on the "zoom to fit page" menu option. This brings up a dialog bow where users can select their preferred shortcut for the feature. This method however, only allows for one keystroke type eg. BACKSPACE or ESCAPE and does not allow the "SHIFT" or "COMMAND" keys. Ama released that it would be better to implement a permanent and meaningful keyboard shortcut for the feature. 
 
 ### Children Node Style Changes
-While working on the bug for folding all nodes and unfolding all nodes, Kiana found that the spacing and overall children nodes were hard to see and required the spacing to be changed. Kiana had found 
+While working on the bug for folding all nodes and unfolding all nodes, Kiana found that the spacing and overall children nodes were hard to see and required the spacing to be changed. Kiana had originally chosen to work on fixing a node folding bug, which was determined that it was never a feature included, and therefore wasn't a bug. However, while working on this feature it became too complex and started dealing with more fundamentals of the project. Kiana later took another direction and found a feature request for changing the node styles to be easier to read. In doing this, Kiana worked on editing the node styles. 
+
+Kiana began looking at how the nodes are created and implemented, it begins by always having the root node on the map and it is the main node. This was a bit different implementation than Kiana initially thought, which meant the changes also applied to the graph that the nodes belonged on. Kiana  
 
 ## Testing
 **Describe how you tested the feature/bug. (Include test protocol and / or screen shots)**
