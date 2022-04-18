@@ -142,7 +142,7 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 1 Hour: Looking into new features and their implementations. This was proving to be too tedious and the Freeplane repository isn't very organized. I finally found a bug that was easy to reproduce and so I'm beginning on fixing this bug.
 - 3 Hour: Building the Freeplane repository, working on fixing the bug node. Ran into a nullPointer exception and activator dependency issue. Undid all my changes, re-imported IntelliJ, the repository, java and restarted personal laptop. Had some issues, decided to choose another feature instead.
 - 15 mins: Debugging and feature help call with Ama.
-- 2 hour: Implementing the feature and finalizing the changes while creating the test file and looking into mockito.n Adding more info to the wiki and beginning to finalize the wiki features content. 
+- 2 hours: Implementing the feature and finalizing the changes while creating the test file and looking into mockito.n Adding more info to the wiki and beginning to finalize the wiki features content. 
 - 1 hour: Adding additional tests and finalizing the wiki docs. 
 
 ### Ama
@@ -150,7 +150,7 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 1 Hour: Looking for and bug that Freeplane has. Assessing whether bugs found are good bugs to be fixed.
 - 1 hour: Downloaded the Freeplane application in order to look for potential features to add, and find new performance bugs. Run into malware issues when opening the downloaded the tool. Fixed by editing privacy settings on Mac. Updating wiki page.
 - 1 hour: Investigating Freeplane application for new features or bugs to implement. Found a potential feature, "zoom to fit page" shortcut. Adding information about new feature to wiki page. 
-- 2 hour: Researching ways to implement the keyboard shortcut. Kiana and I run into issues running Freeplane on IntelliJ and are attempting to resolve them. Adding more information on the feature to the wiki.
+- 2 hours: Researching ways to implement the keyboard shortcut. Kiana and I run into issues running Freeplane on IntelliJ and are attempting to resolve them. Adding more information on the feature to the wiki.
 - 1 hour: Looking into Freeplane running error. Building the project and running with gradle. 
 - 15 mins: Debugging and feature help call with Kiana.
-- 2 hour: Working on the zoom to fit feature, adding implementation and finding all instances.
+- 2 hours: Working on the zoom to fit feature, adding implementation and finding all instances.
