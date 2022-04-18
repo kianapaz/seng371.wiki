@@ -161,4 +161,4 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 2 hours: Researching ways to implement the keyboard shortcut. Kiana and I run into issues running Freeplane on IntelliJ and are attempting to resolve them. Adding more information on the feature to the wiki.
 - 1 hour: Looking into Freeplane running error. Building the project and running with gradle. 
 - 15 mins: Debugging and feature help call with Kiana.
-- 2 hours: Working on the zoom to fit feature, adding implementation and finding all instances.
+- 3 hours: Working on the zoom to fit feature, adding implementation and finding all instances. Could not find a way to implement the feature and decided to drop it in the interest of time.
