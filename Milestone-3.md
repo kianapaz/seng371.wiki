@@ -37,10 +37,10 @@ While looking for a ways to implement the keyboard shortcut, Ama Found that Free
 
 Implementing this feature however, proved to be more difficult than expected. After looking through code in the repository, Ama found a method, `setupActions` which uses `bindAction` to perform the zoom actions when a specific keystroke is pressed. It also uses a `MenuShortcut` class which can be used to create a menu shortcut. Ama decided this would be useful in creating the keyboard shortcut. The `FitToPage` class was then discovered and Ama created a method attempting to create the shortcut and assign the shortcut to the FittoPage action and used the letter 'A' as the keyboard shortcut.
 
-```MenuShortcut ms = new MenuShortcut(KeyEvent.VK_A, false);
+```java
+MenuShortcut ms = new MenuShortcut(KeyEvent.VK_A, false);
 ```
 
-Therefore, Ama and Kiana decided it was best to drop the feature and focus on the others. 
 
 ### Children Node Style Changes
 While working on the bug for folding all nodes and unfolding all nodes, Kiana found that the spacing and overall children nodes were hard to see and required the spacing to be changed. Kiana had originally chosen to work on fixing a node folding bug, which was determined that was never a feature included, and therefore wasn't a bug. However, while working on this feature it became too complex and started dealing with more fundamentals of the project. Kiana later took another direction and found a feature request for changing the node styles to be easier to read. In doing this, Kiana worked on editing the node styles. 
