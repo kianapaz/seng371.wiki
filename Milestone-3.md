@@ -148,7 +148,7 @@ A log book that tracks our work times and tasks performed of all work that team 
 - 1 Hour: Working on additions to the Wiki page, as well as setup and downloaded Freeplane the tool (not the code) and began looking into the performance bugs and new features. Deciding which implementations are best and most straightforward. 
 - 1 Hour: Investigating a bug about adding children nodes to a basic Mind Map and having notes erased when deleting the empty child node. proved to be a difficult bug to reproduce and decided against fixing this bug.
 - 1 Hour: Looking into new features and their implementations. This was proving to be too tedious and the Freeplane repository isn't very organized. I finally found a bug that was easy to reproduce and so I'm beginning on fixing this bug.
-- 3 Hour: Building the Freeplane repository, working on fixing the bug node. Ran into a nullPointer exception and activator dependency issue. Undid all my changes, re-imported IntelliJ, the repository, java and restarted personal laptop. Had some issues, decided to choose another feature instead.
+- 3 Hours: Building the Freeplane repository, working on fixing the bug node. Ran into a nullPointer exception and activator dependency issue. Undid all my changes, re-imported IntelliJ, the repository, java and restarted personal laptop. Had some issues, decided to choose another feature instead.
 - 15 mins: Debugging and feature help call with Ama.
 - 2 hours: Implementing the feature and finalizing the changes while creating the test file and looking into mockito.n Adding more info to the wiki and beginning to finalize the wiki features content. 
 - 1 hour: Adding additional tests and finalizing the wiki docs. 
