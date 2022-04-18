@@ -35,12 +35,14 @@ Austin wanted to add his toggle action to the existing dropdown menus in Freepla
 ### Zoom to fit page keyboard shortcut
 While looking for a ways to implement the keyboard shortcut, Ama Found that Freeplane has the option to manually set a keyboard shortcut for the feature. This is done by holding down he "Ctrl" key and clicking on the "zoom to fit page" menu option. This brings up a dialog bow where users can select their preferred shortcut for the feature. This method however, only allows for one keystroke type eg. BACKSPACE or ESCAPE and does not allow the "SHIFT" or "COMMAND" keys. Ama released that it would be better to implement a permanent and meaningful keyboard shortcut for the feature. 
 
-Implementing this feature however, proved to be more difficult than expected. After looking through code in the repository, Ama found a method, `setupActions` which uses `bindAction` to perform the zoom actions when a specific keystroke is pressed. It also uses a `MenuShortcut` class which can be used to create a menu shortcut. Ama decided this would be useful in creating the keyboard shortcut. The `FitToPage` class was then discovered and Ama created a method attempting to create the shortcut and assign the shortcut to the FittoPage action and used the letter 'A' as the keyboard shortcut.
+Implementing this feature however, proved to be more difficult than expected. After looking through code in the repository, Ama found a method, `setupActions` which uses `bindAction` to perform the zoom actions when a specific keystroke is pressed. It also uses a `MenuShortcut` class which can be used to create a menu shortcut. Ama decided this would be useful in creating the keyboard shortcut. The `FitToPage` class was then discovered and Ama created a method attempting to create the shortcut and assign the shortcut to the FitToPage action and used the letter 'A' as the keyboard shortcut.
 
 ```java
 MenuShortcut ms = new MenuShortcut(KeyEvent.VK_A, false);
 ```
+Assigning the shortcut to the action was the difficult part. Ama tried utilizing the `setActionCommand` to set the action `FitToPage` to the button `VK_A`. Ama decided to look for other means of implementing this action, searched and tried creating methods for this process but to no avail. 
 
+After hours of trial and errors and consulting with Kiana, Ama and Kiana decided it would be best to drop the feature entirely and focus on the other features. 
 
 ### Children Node Style Changes
 While working on the bug for folding all nodes and unfolding all nodes, Kiana found that the spacing and overall children nodes were hard to see and required the spacing to be changed. Kiana had originally chosen to work on fixing a node folding bug, which was determined that was never a feature included, and therefore wasn't a bug. However, while working on this feature it became too complex and started dealing with more fundamentals of the project. Kiana later took another direction and found a feature request for changing the node styles to be easier to read. In doing this, Kiana worked on editing the node styles. 
